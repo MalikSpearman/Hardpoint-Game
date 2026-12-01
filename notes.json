@@ -1,0 +1,12 @@
+[
+ {
+  "version": "0.1.0",
+  "date": "Dec 1, 2026",
+  "title": "Desktop launch",
+  "items": [
+   "Project Hardpoint now runs as a desktop app with its own launcher and automatic updates.",
+   "Round start: 3-2-1-GO countdown you can move during; attacks connect 1 second after GO (Rogue Run rooms: READY / GO).",
+   "Frame cap setting (30/60/120/144/240, or unlocked on desktop) and an FPS counter (F3)."
+  ]
+ }
+]
