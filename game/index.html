@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Project Hardpoint · Combat Prototype</title>
+<title>KNOCKOFFS!</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Saira+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Saira+Condensed:wght@600;700&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;0,900;1,800;1,900&family=Luckiest+Guy&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root { --p1:#ff8a1f; --p2:#49c6ff; --ink:#f4f1ea; --dim:#9aa3b2; --bg:#0d1017; }
+  :root { --p1:#ffd400; --p2:#49c6ff; --ink:#f4f1ea; --dim:#9aa3b2; --bg:#0d1017; }
   * { box-sizing:border-box; }
   html,body { margin:0; height:100%; background:var(--bg); overflow:hidden; color:var(--ink);
     font-family:'Rajdhani','Segoe UI',system-ui,sans-serif; -webkit-user-select:none; user-select:none; touch-action:none; }
@@ -52,7 +52,7 @@
   #combo1 { left:26px; color:var(--p1); } #combo2 { right:26px; text-align:right; color:var(--p2); }
   @keyframes pop { from { transform:scale(1.5); } to { transform:scale(1); } }
   #announce { position:absolute; left:0; right:0; top:36%; text-align:center; font-weight:700; font-style:italic; font-size:min(15vw,120px);
-    letter-spacing:.04em; color:#fff; text-shadow:0 5px 0 #000, 0 0 40px rgba(255,138,31,.75); opacity:0; }
+    letter-spacing:.04em; color:#fff; text-shadow:0 5px 0 #000, 0 0 40px rgba(255,212,0,.75); opacity:0; }
   #announce.go { animation:ann 1.25s ease-out forwards; }
   #announce.hold { opacity:1; }
   #announce small { display:block; font-size:.24em; letter-spacing:.3em; color:var(--p1); font-style:normal; }
@@ -76,7 +76,7 @@
   #cCore:not(.wait) .ring { box-shadow:0 0 18px var(--p1); }
   body.touch #cCore { display:none; }
   #reticle { position:absolute; width:74px; height:74px; margin:-37px 0 0 -37px; border:2px solid var(--p1); border-radius:50%; opacity:.9; display:none;
-    box-shadow:0 0 12px rgba(255,138,31,.7), inset 0 0 12px rgba(255,138,31,.4); }
+    box-shadow:0 0 12px rgba(255,212,0,.7), inset 0 0 12px rgba(255,212,0,.4); }
   #reticle::before, #reticle::after { content:''; position:absolute; left:50%; top:50%; background:var(--p1); }
   #reticle::before { width:96px; height:2px; margin:-1px 0 0 -48px; -webkit-mask:linear-gradient(90deg,#000 0 18%,transparent 18% 82%,#000 82%); mask:linear-gradient(90deg,#000 0 18%,transparent 18% 82%,#000 82%); }
   #reticle::after { height:96px; width:2px; margin:-48px 0 0 -1px; -webkit-mask:linear-gradient(#000 0 18%,transparent 18% 82%,#000 82%); mask:linear-gradient(#000 0 18%,transparent 18% 82%,#000 82%); }
@@ -150,10 +150,10 @@
   body.touch #touch { display:block; } body.touch #help, body.touch .chip kbd { display:none; }
   #stickZone { position:absolute; left:0; top:22%; bottom:0; width:45%; }
   #stick { position:absolute; width:120px; height:120px; margin:-60px 0 0 -60px; border-radius:50%; border:2px solid rgba(244,241,234,.35); background:rgba(13,16,23,.35); left:90px; bottom:40px; top:auto; }
-  #stick i { position:absolute; left:50%; top:50%; width:54px; height:54px; margin:-27px 0 0 -27px; border-radius:50%; background:rgba(255,138,31,.75); }
+  #stick i { position:absolute; left:50%; top:50%; width:54px; height:54px; margin:-27px 0 0 -27px; border-radius:50%; background:rgba(255,212,0,.75); }
   .tb { position:absolute; width:64px; height:64px; border-radius:50%; border:2px solid rgba(244,241,234,.5); background:rgba(13,16,23,.55); color:var(--ink);
     font:700 13px 'Rajdhani',sans-serif; letter-spacing:.06em; display:flex; align-items:center; justify-content:center; }
-  .tb.on { background:rgba(255,138,31,.8); color:#0d1017; }
+  .tb.on { background:rgba(255,212,0,.8); color:#0d1017; }
   .tb.big { width:82px; height:82px; font-size:15px; }
   #tGun { right:22px; bottom:96px; } #tMelee { right:118px; bottom:40px; } #tJump { right:28px; bottom:14px; width:70px; height:70px; }
   #tCore { right:206px; bottom:170px; border-color:#ffd24a; color:#ffd24a; }
@@ -288,8 +288,16 @@
 <div id="rotate">Turn your phone sideways for the best view</div>
 
 <div class="overlay" id="title">
-  <h1>PROJECT <span>HARDPOINT</span></h1>
-  <h2>COMBAT PROTOTYPE</h2>
+  <img class="ko-art" src="./keyart.jpg" alt="">
+  <div class="ko-shade"></div>
+  <div class="ko-left">
+    <div class="ko-studs"><i></i><i></i><i></i><i></i></div>
+    <h1 class="ko-logo">KNOCK<span>OFFS!</span></h1>
+    <div class="ko-sub">The bootleg robo brawler · <b>Wave 1: Toy Box</b></div>
+    <div id="loading">LOADING TOYS<div id="bar"><i></i></div></div>
+    <button class="btn ko-start" id="start" style="display:none"><i class="ko-key">A</i>PRESS START</button>
+  </div>
+  <details class="ko-ctrl"><summary>CONTROLS</summary>
   <div class="grid" id="keys">
     <div><span>Move</span><b>WASD / left stick</b></div>
     <div><span>Jump, air dash</span><b>Space / ✕</b></div>
@@ -308,14 +316,13 @@
     <div><span>Impact frames on/off</span><b>V</b></div>
   </div>
   <p class="tips">Strike three times to <b>launch</b>, keep striking to <b>chase into the air</b> and spike them down, then finish with a <b>bomb</b> or <b>charge</b>. Hold <b>away</b> on the third strike for a <b>ground slam</b>. Knock them into the fence for a <b>wall bounce</b>. Gun fire fills the white gauge under their health; fill it for a <b>knockdown</b>.</p>
-  <div id="loading">LOADING MODELS<div id="bar"><i></i></div></div>
-  <button class="btn" id="start" style="display:none">START</button>
-  <p class="tips" style="margin:18px 0 0;font-size:13px">Stand-in models: Universal Animation Library by Quaternius and Space Base Bits by Kay Lousberg. Sounds: Kenney. Music via OpenGameArt: mintodog, iamoneabe, Tsorthan Grove, Tricks &amp; Traps, ansimuz, umplix, joth, isaiah658, Holizna, congusbongus, northivanastan &amp; Bloo. Extra sounds and announcer: Kenney, StarNinjas, rubberduck, qubodup, faxcorp, ignasd, artisticdude, themightyglider, Spring Spring, yd, cough-e. All CC0.</p>
+  </details>
+  <p class="tips ko-credits" style="margin:18px 0 0;font-size:13px">Stand-in models: Universal Animation Library by Quaternius and Space Base Bits by Kay Lousberg. Sounds: Kenney. Music via OpenGameArt: mintodog, iamoneabe, Tsorthan Grove, Tricks &amp; Traps, ansimuz, umplix, joth, isaiah658, Holizna, congusbongus, northivanastan &amp; Bloo. Extra sounds and announcer: Kenney, StarNinjas, rubberduck, qubodup, faxcorp, ignasd, artisticdude, themightyglider, Spring Spring, yd, cough-e. All CC0.</p>
 </div>
 
 <div id="garage" style="display:none">
   <div class="gtop">
-    <div class="gtabs gmode" id="gmode"><button class="gtab" data-mode="run">ROGUE RUN</button><button class="gtab" data-mode="league">LEAGUE</button><button class="gtab" data-mode="free">FREE PLAY</button><button class="gtab" data-mode="versus">2P VERSUS</button><button class="gtab" data-mode="royale">ROYALE</button></div>
+    <div class="gtabs gmode" id="gmode"><button class="gtab" data-mode="run">ROGUE RUN</button><button class="gtab" data-mode="league">LEAGUE</button><button class="gtab" data-mode="free">FREE PLAY</button><button class="gtab" data-mode="versus">2P VERSUS</button><button class="gtab" data-mode="royale">ROYALE</button></div><button class="gtab" id="gcap" style="margin-left:4px;background-color:#e8322b !important;color:#fff !important">CAPSULES</button>
     <div class="gmodeinfo"><div class="gopp" id="gfree"><span>OPPONENT</span><button id="goppPrev" class="garr" aria-label="Previous opponent">◀</button><b id="goppName">KAITO</b><button id="goppNext" class="garr" aria-label="Next opponent">▶</button><button id="goppShuffle" class="gmini">SHUFFLE PARTS</button><button id="goppArena" class="gmini">ARENA</button></div><div id="gleague"></div><div id="grun"></div><div class="gopp" id="gversus"><span>EDITING</span><button class="gtab" data-edit="p">PLAYER 1</button><button class="gtab" data-edit="e">PLAYER 2</button><button id="gvsArena" class="gmini">ARENA</button><small id="gvsHint"></small></div></div>
   </div>
   <div class="gleft"><div class="ghead"><h3>PILOTS</h3><div class="gtabs" id="gcores"></div></div></div>
@@ -343,6 +350,105 @@
   <h1>PAUSED</h1><h2>ESC / OPTIONS TO RESUME</h2>
   <div class="rbtns"><button class="btn" id="resume">RESUME</button><button class="btn alt" id="pgfx">GRAPHICS: HIGH</button><button class="btn alt" id="pfps">FPS: OFF</button><button class="btn alt" id="pcap">FRAME CAP: DISPLAY</button><button class="btn alt" id="pquit">QUIT TO GARAGE</button></div>
 </div>
+
+<div id="capsule"><div class="cm"><div class="cm-globe" id="cmGlobe"></div><div class="cm-body"><button class="cm-crank" id="cmCrank" aria-label="Turn the crank"></button><div class="cm-label">1 TOKEN / TURN</div><div class="cm-chute"></div><div class="cm-ball" id="cmBall"></div></div></div>
+<div class="cm-side"><h2>CAPSULE <span>MACHINE</span></h2><p>Win matches to earn tokens. Every turn drops a capsule with a part from the Wave 1 toy lines. The capsule colour shows its rarity.</p><div class="cm-q" id="cmQ"></div>
+<div class="cm-prize" id="cmPrize"></div><div class="cm-btns"><button class="btn" id="cmTurn">TURN THE CRANK</button><button class="btn alt" id="cmClose">BACK</button></div></div></div>
+<style id="ko-theme">
+/* ───── KNOCKOFFS! theme: Rivals-clean layout, toy-plastic materials ───── */
+:root { --p1:#ffd400; --p2:#3fb7ff; --ink:#f7f7f2; --dim:#a9b0bc; --bg:#0f1115; --kp:#1b1f27; --kp2:#242a35; --ky:#ffd400; --kgl:linear-gradient(180deg,rgba(255,255,255,.42),rgba(255,255,255,0) 52%); }
+html,body { font-family:'Barlow Condensed','Rajdhani',sans-serif; }
+#hud { font-family:'Barlow Condensed','Saira Condensed',sans-serif; }
+/* buttons: glossy moulded plastic */
+.btn { font:900 italic 26px 'Barlow Condensed',sans-serif !important; letter-spacing:.06em; color:#0f1115; background:var(--ky); border-radius:14px; transform:none; padding:12px 40px;
+  box-shadow:inset 0 -5px 0 rgba(0,0,0,.18), 0 6px 0 #a88a00, 0 10px 22px rgba(0,0,0,.4); background-image:var(--kgl); }
+.btn:active { transform:translateY(3px); box-shadow:inset 0 -3px 0 rgba(0,0,0,.18), 0 3px 0 #a88a00; }
+.btn.alt { color:#0f1115 !important; background-color:#e9ebef; box-shadow:inset 0 -5px 0 rgba(0,0,0,.12), 0 6px 0 #8c93a0; }
+/* title / press start */
+#title { background:#0f1115; align-items:flex-start; justify-content:center; text-align:left; padding:0 0 0 6vw; }
+#title .ko-art { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:70% 30%; }
+#title .ko-shade { position:absolute; inset:0; background:linear-gradient(90deg,rgba(15,17,21,.94) 0 30%,rgba(15,17,21,.35) 62%,rgba(15,17,21,0)); }
+#title .ko-shade::after { content:''; position:absolute; left:0; top:0; bottom:0; width:14px; background:var(--ky); }
+.ko-left { position:relative; display:flex; flex-direction:column; align-items:flex-start; gap:14px; }
+.ko-studs { display:flex; gap:10px; } .ko-studs i { width:26px; height:26px; border-radius:50%; background:var(--ky); background-image:var(--kgl); box-shadow:inset 0 -4px 0 rgba(0,0,0,.22), 0 3px 0 rgba(0,0,0,.35); }
+.ko-logo { margin:0 !important; font:400 min(15vw,150px)/0.82 'Luckiest Guy',cursive !important; color:#fff; letter-spacing:.01em !important; font-style:normal !important;
+  -webkit-text-stroke:5px #0f1115; paint-order:stroke fill; text-shadow:0 8px 0 #0f1115 !important; }
+.ko-logo span { display:block; color:var(--ky) !important; }
+.ko-sub { font:700 22px 'Fredoka',sans-serif; color:#d9dde4; } .ko-sub b { color:var(--ky); font-weight:700; }
+#title #loading { font:800 italic 18px 'Barlow Condensed',sans-serif; letter-spacing:.2em; color:#d9dde4; }
+#title #bar { width:280px; height:12px; border-radius:6px; background:rgba(255,255,255,.12); overflow:hidden; margin-top:8px; } #title #bar i { display:block; height:100%; background:var(--ky); border-radius:6px; }
+.ko-start { margin-top:18px; display:inline-flex !important; align-items:center; gap:14px; font-size:30px !important; letter-spacing:.12em !important; animation:koPulse 1.6s ease-in-out infinite; }
+.ko-start[style*="none"] { display:none !important; }
+.ko-key { font-style:normal; width:40px; height:40px; border-radius:50%; background:#0f1115; color:var(--ky); display:inline-flex; align-items:center; justify-content:center; font:900 22px 'Barlow Condensed',sans-serif; }
+@keyframes koPulse { 0%,100% { filter:none; } 50% { filter:brightness(1.12); transform:translateY(-2px); } }
+.ko-ctrl { position:absolute; right:3vw; bottom:3vh; max-width:640px; background:rgba(15,17,21,.86); border-radius:18px; padding:10px 18px; color:var(--dim); z-index:2; }
+.ko-ctrl summary { cursor:pointer; font:900 italic 20px 'Barlow Condensed',sans-serif; color:#fff; letter-spacing:.08em; list-style:none; } .ko-ctrl summary::before { content:'＋ '; color:var(--ky); } .ko-ctrl[open] summary::before { content:'－ '; }
+.ko-ctrl .grid { margin:10px 0 8px; font-size:16px; } .ko-ctrl .tips { font-size:15px; margin:0; text-align:left; }
+.ko-credits { position:absolute; left:6vw; bottom:2.4vh; max-width:44vw !important; text-align:left; font-size:11px !important; opacity:.55; margin:0 !important; }
+/* overlays */
+.overlay { background:radial-gradient(ellipse at center, rgba(15,17,21,.7), rgba(15,17,21,.96)); }
+.overlay h1 { font:900 italic min(13vw,104px)/0.9 'Barlow Condensed',sans-serif; letter-spacing:0; text-shadow:0 5px 0 rgba(0,0,0,.6); }
+.overlay h2 { font:800 italic 20px 'Barlow Condensed',sans-serif; letter-spacing:.22em; }
+#announce { font-family:'Barlow Condensed',sans-serif; font-weight:900; text-shadow:0 6px 0 #0f1115, 0 0 40px rgba(255,212,0,.6); }
+#callout { font-family:'Barlow Condensed',sans-serif; font-weight:900; color:var(--ky); }
+/* garage */
+.gtop { background:rgba(15,17,21,.94) !important; box-shadow:none !important; border-bottom:4px solid var(--ky); }
+.gtab, .gmini, .garr { font:800 italic 17px 'Barlow Condensed',sans-serif !important; letter-spacing:.04em; background:var(--kp2) !important; border:0 !important; border-radius:12px; color:#e9ebef; background-image:var(--kgl) !important; box-shadow:inset 0 -3px 0 rgba(0,0,0,.3); }
+.gtab { transform:none !important; padding:8px 16px !important; font-size:20px !important; } .gtab.sel { background-color:var(--ky) !important; color:#0f1115 !important; }
+.gleft, .gright { background:rgba(15,17,21,.9) !important; }
+.gleft .ghead h3, .gsec { font:900 italic 15px 'Barlow Condensed',sans-serif !important; letter-spacing:.14em !important; color:var(--ky) !important; }
+.gpilot { clip-path:none !important; border-radius:14px; border-bottom:0 !important; background:var(--kp2) !important; box-shadow:inset 0 -4px 0 rgba(0,0,0,.35); }
+.gpilot span { font:800 italic 14px 'Barlow Condensed',sans-serif !important; background:rgba(15,17,21,.85) !important; }
+.gpilot.sel { outline:4px solid var(--ky) !important; } .gpilot.sel span { background:var(--ky) !important; color:#0f1115 !important; }
+.gslot { background:var(--kp) !important; border-radius:14px; background-image:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,0) 40%) !important; }
+.gslot u { font:800 italic 12px 'Barlow Condensed',sans-serif !important; letter-spacing:.12em !important; }
+.gname strong { font:900 italic 23px 'Barlow Condensed',sans-serif !important; }
+.gname small { font-family:'Fredoka',sans-serif !important; font-weight:500 !important; font-size:13px !important; }
+.garr { border-radius:50% !important; }
+.wbar { border-radius:6px; overflow:hidden; border:0 !important; background:#262b35 !important; } .wbar i { background:var(--ky) !important; border-radius:6px; }
+#gfight { font:900 italic 42px 'Barlow Condensed',sans-serif !important; transform:none !important; border-radius:18px; border-bottom:0 !important; background:var(--ky) !important; background-image:var(--kgl) !important; box-shadow:inset 0 -6px 0 rgba(0,0,0,.2), 0 6px 0 #a88a00 !important; }
+.gmid .gcore { border-left:0 !important; border-radius:18px; }
+.gcinfo h4 { font:900 italic 52px/0.9 'Barlow Condensed',sans-serif !important; }
+.diff { transform:none !important; border-radius:12px; border:0 !important; font:800 italic 17px 'Barlow Condensed',sans-serif !important; } .diff.sel { background:var(--ky) !important; }
+/* HUD (the new-HUD layer) */
+.nhp { border-radius:18px !important; }
+#nh-doll { border-radius:22px !important; background:rgba(15,17,21,.72) !important; border:0 !important; box-shadow:0 0 0 3px rgba(255,212,0,.0) !important; }
+#nh-name { font:900 italic 30px 'Barlow Condensed',sans-serif !important; color:var(--ky) !important; }
+#nh-hp { font:900 italic 46px/0.9 'Barlow Condensed',sans-serif !important; }
+#nh-seg i { border-radius:3px; }
+#nh-boost { border-radius:6px; overflow:hidden; }
+#nh-top { border-radius:18px !important; background:rgba(15,17,21,.85) !important; }
+#nh-top .tm { font:900 italic 36px 'Barlow Condensed',sans-serif !important; }
+#nh-top .tape { background:var(--ky) !important; color:#0f1115 !important; border-radius:10px; transform:none !important; font:900 italic 15px 'Barlow Condensed',sans-serif !important; }
+.nb .k { border-radius:16px !important; background-image:var(--kgl) !important; }
+.rcard { clip-path:none !important; border-radius:20px !important; border:0 !important; border-top:8px solid var(--bc) !important; background:#1b1f27 !important; background-image:var(--kgl) !important; }
+.rcard b { font:900 italic 28px/1 'Barlow Condensed',sans-serif !important; } .rcard p { font-family:'Fredoka',sans-serif !important; font-size:15px !important; }
+#ptag { border-radius:14px; border-width:0 !important; border-top:6px solid var(--pc) !important; }
+#ultcut b { font-family:'Barlow Condensed',sans-serif !important; font-weight:900 !important; font-style:italic; }
+/* capsule machine */
+#capsule { position:fixed; inset:0; z-index:8; display:none; align-items:center; justify-content:center; gap:5vw; background:radial-gradient(ellipse at 40% 50%, rgba(255,212,0,.18), rgba(15,17,21,.96) 60%); font-family:'Barlow Condensed',sans-serif; color:#fff; }
+#capsule.on { display:flex; }
+.cm { position:relative; width:340px; height:560px; flex:none; }
+.cm-globe { position:absolute; left:10px; top:0; width:320px; height:320px; border-radius:50%; background:radial-gradient(circle at 35% 30%, rgba(255,255,255,.55), rgba(255,255,255,.12) 45%, rgba(255,255,255,.06)); border:7px solid #0f1115; overflow:hidden; box-shadow:inset 0 0 40px rgba(255,255,255,.35); }
+.cm-globe i { position:absolute; width:70px; height:70px; border-radius:50%; border:4px solid #0f1115; background:linear-gradient(180deg,var(--c) 50%,#f7f7f2 50%); transition:transform .5s; }
+.cm-body { position:absolute; left:0; top:296px; width:340px; height:260px; border-radius:26px; background:#e8322b; background-image:var(--kgl); border:7px solid #0f1115; }
+.cm-crank { position:absolute; left:115px; top:40px; width:110px; height:110px; border-radius:50%; background:#e9ebef; border:7px solid #0f1115; cursor:pointer; transition:transform .9s cubic-bezier(.3,1.4,.5,1); }
+.cm-crank::after { content:''; position:absolute; left:41px; top:-6px; width:14px; height:110px; border-radius:7px; background:#0f1115; }
+.cm-chute { position:absolute; right:22px; bottom:22px; width:96px; height:86px; border-radius:18px; background:#0f1115; }
+.cm-label { position:absolute; left:20px; bottom:26px; padding:6px 12px; border-radius:10px; background:#fff; color:#0f1115; font:900 italic 18px 'Barlow Condensed',sans-serif; }
+.cm-ball { position:absolute; right:38px; bottom:38px; width:66px; height:66px; border-radius:50%; border:4px solid #0f1115; background:linear-gradient(180deg,var(--c) 50%,#f7f7f2 50%); opacity:0; transform:translateY(-120px) scale(.6); }
+#capsule.drop .cm-ball { animation:cmDrop .8s cubic-bezier(.3,1.5,.6,1) forwards; }
+@keyframes cmDrop { 0% { opacity:1; transform:translateY(-120px) scale(.6); } 100% { opacity:1; transform:translateY(0) scale(1); } }
+.cm-side { width:min(560px,46vw); display:flex; flex-direction:column; gap:16px; }
+.cm-side h2 { margin:0; font:900 italic 64px/0.9 'Barlow Condensed',sans-serif; } .cm-side h2 span { color:var(--ky); }
+.cm-side p { margin:0; font:500 17px/1.4 'Fredoka',sans-serif; color:#cfd3da; }
+.cm-q { display:flex; gap:10px; align-items:center; font:900 italic 24px 'Barlow Condensed',sans-serif; } .cm-q i { width:34px; height:34px; border-radius:50%; background:#c9ced8; background-image:var(--kgl); border:3px solid #0f1115; box-shadow:inset 0 0 0 4px #e9ebef; }
+.cm-q i.off { opacity:.25; }
+.cm-prize { display:none; padding:20px 22px; border-radius:22px; background:#fff; color:#0f1115; border-top:10px solid var(--c); animation:cmPop .45s cubic-bezier(.3,1.6,.5,1); }
+.cm-prize.on { display:block; } .cm-prize u { text-decoration:none; font:900 italic 15px 'Barlow Condensed',sans-serif; letter-spacing:.14em; color:var(--c2); } .cm-prize b { display:block; font:900 italic 42px/1 'Barlow Condensed',sans-serif; margin:4px 0; } .cm-prize p { color:#333 !important; }
+@keyframes cmPop { from { transform:scale(.6); opacity:0; } to { transform:scale(1); opacity:1; } }
+.cm-btns { display:flex; gap:12px; flex-wrap:wrap; }
+</style>
 
 <script type="module" src="./game.js"></script>
 </body>
