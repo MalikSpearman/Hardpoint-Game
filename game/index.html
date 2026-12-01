@@ -448,6 +448,18 @@ html,body { font-family:'Barlow Condensed','Rajdhani',sans-serif; }
 .cm-prize.on { display:block; } .cm-prize u { text-decoration:none; font:900 italic 15px 'Barlow Condensed',sans-serif; letter-spacing:.14em; color:var(--c2); } .cm-prize b { display:block; font:900 italic 42px/1 'Barlow Condensed',sans-serif; margin:4px 0; } .cm-prize p { color:#333 !important; }
 @keyframes cmPop { from { transform:scale(.6); opacity:0; } to { transform:scale(1); opacity:1; } }
 .cm-btns { display:flex; gap:12px; flex-wrap:wrap; }
+
+/* SUPERVIVE-style damage numbers and event feed */
+#dmgn { position:fixed; inset:0; pointer-events:none; z-index:5; }
+#dmgn .dn { position:absolute; left:0; top:0; font:900 italic 36px 'Barlow Condensed',sans-serif; color:#fff; -webkit-text-stroke:5px #0f1115; paint-order:stroke fill; letter-spacing:.02em; will-change:transform; }
+#dmgn .dn.big { font-size:52px; color:#ffd400; } #dmgn .dn.dot { font-size:22px; color:#ffb070; } #dmgn .dn.me { font-size:24px; color:#ff5a5a; }
+#dmgn .dn.pop { animation:dnPop .22s cubic-bezier(.3,1.8,.5,1); }
+@keyframes dnPop { from { font-size:150%; } }
+#kfeed { position:fixed; right:22px; top:84px; z-index:5; display:flex; flex-direction:column; gap:6px; align-items:flex-end; pointer-events:none; }
+#kfeed .kf { padding:6px 14px; border-radius:12px; background:rgba(15,17,21,.86); border-left:6px solid var(--c); font:800 italic 17px 'Barlow Condensed',sans-serif; color:#e9ebef; letter-spacing:.04em; animation:kfIn .25s ease-out; transition:opacity .4s, transform .4s; }
+#kfeed .kf b { color:#fff; } #kfeed .kf.out { opacity:0; transform:translateX(30px); }
+@keyframes kfIn { from { opacity:0; transform:translateX(40px); } }
+body.ingarage #dmgn, body.ingarage #kfeed { display:none; }
 </style>
 
 <script type="module" src="./game.js"></script>

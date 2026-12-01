@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.2.1",
+  "date": "Dec 1, 2026",
+  "title": "Controls fix + hit feedback",
+  "items": [
+   "Royale: fixed controls locking up near loot boxes (stick no longer opens the loot panel)",
+   "Royale: you can move, jump and fight with a loot panel open; walk away to close it",
+   "Damage numbers and a kill/break feed",
+   "Jump pads, spike landings and punchier toon explosions"
+  ]
+ },
+ {
   "version": "0.2.0",
   "date": "Dec 1, 2026",
   "title": "KNOCKOFFS! Wave 1: Toy Box",
