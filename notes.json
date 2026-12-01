@@ -1,5 +1,18 @@
 [
  {
+  "version": "0.1.1",
+  "date": "Dec 1, 2026",
+  "title": "Off-hand guns & armor break",
+  "items": [
+   "Any gun can now go on your left arm as an off-hand gun: Strike fires it instead of a melee string, so you can dual-wield.",
+   "Strikes now swing the arm that actually carries your arm part.",
+   "Jump again in the air with no direction held for a straight-up boost jump.",
+   "Bosses no longer freeze when their gauge breaks — their armor breaks for 15 s, so every hit staggers them.",
+   "Thruster Cells raise your boost meter: Battle Royale pickups (+15 per match, max +60), Rogue Run drops and a shop item.",
+   "New launcher and installer art."
+  ]
+ },
+ {
   "version": "0.1.0",
   "date": "Dec 1, 2026",
   "title": "Desktop launch",
