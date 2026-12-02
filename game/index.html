@@ -123,6 +123,7 @@
   .gopp { display:flex; align-items:center; gap:8px; font-size:13px; letter-spacing:.16em; color:var(--dim); font-weight:700; border-bottom:1px solid #2a3040; padding-bottom:10px; } .gopp b { font-size:22px; color:var(--p2); min-width:74px; text-align:center; letter-spacing:.06em; font-style:italic; }
   .gmini { padding:0 12px; height:44px; font-size:13px; margin-left:auto; } #goppArena { margin-left:0; }
   .gopp { flex-wrap:wrap; } .gmode { align-self:flex-start; } .gmode .gtab.sel { background:#ffd24a; }
+  #grsave { display:flex; align-items:center; gap:12px; margin-top:8px; padding:8px 12px; background:rgba(255,210,58,.1); border-left:4px solid #ffd23a; } #grsave span { font-size:12px; letter-spacing:.2em; color:#ffd23a; font-weight:700; } #grsave b { font-size:16px; font-style:normal; color:#eef2f7; flex:1; } #grsave .gtab { flex:none; }
   #grun b { font-size:23px; font-style:italic; color:#ffd23a; letter-spacing:.04em; } #grun p { margin:2px 0 0; font-size:15px; color:var(--dim); font-weight:600; } #grun i { font-style:normal; color:#ff8a6a; } #grun { border-bottom:1px solid #2a3040; padding-bottom:10px; }
   #gleague { border-bottom:1px solid #2a3040; padding-bottom:10px; position:relative; } #gleague b { font-size:23px; font-style:italic; color:var(--p2); letter-spacing:.04em; }
   #gleague p { margin:2px 0 0; font-size:15px; color:var(--dim); font-weight:600; padding-right:130px; } #gleague i { font-style:normal; color:#ffd24a; }
@@ -348,7 +349,7 @@
 
 <div class="overlay" id="pause" style="display:none">
   <h1>PAUSED</h1><h2>ESC / OPTIONS TO RESUME</h2>
-  <div class="rbtns"><button class="btn" id="resume">RESUME</button><button class="btn alt" id="pgfx">GRAPHICS: HIGH</button><button class="btn alt" id="pfps">FPS: OFF</button><button class="btn alt" id="pcap">FRAME CAP: DISPLAY</button><button class="btn alt" id="pquit">QUIT TO GARAGE</button></div>
+  <div class="rbtns"><button class="btn" id="resume">RESUME</button><button class="btn alt" id="pgfx">GRAPHICS: HIGH</button><button class="btn alt" id="pfps">FPS: OFF</button><button class="btn alt" id="pcap">FRAME CAP: DISPLAY</button><button class="btn alt" id="psave" style="display:none">SAVE &amp; QUIT</button><button class="btn alt" id="pquit">QUIT TO GARAGE</button></div>
 </div>
 
 <div id="capsule"><div class="cm"><div class="cm-globe" id="cmGlobe"></div><div class="cm-body"><button class="cm-crank" id="cmCrank" aria-label="Turn the crank"></button><div class="cm-label">1 TOKEN / TURN</div><div class="cm-chute"></div><div class="cm-ball" id="cmBall"></div></div></div>
