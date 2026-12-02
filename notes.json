@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.3.1",
+  "date": "Dec 1, 2026",
+  "title": "Rollback netcode, charge attacks, online garage",
+  "items": [
+   "Online Versus uses rollback netcode: your robot responds instantly and late inputs are corrected by rewinding a few frames",
+   "Hold strike through your first swing to charge a finisher unique to each melee weapon",
+   "Customize your full loadout from the online room, every part unlocked, one saved build per pilot",
+   "New attack effects, dimmer white flashes, air counters hang briefly before you fall",
+   "Footsteps match your robot's stride and the ground you walk on; volume controls; pause works again; D-pad no longer moves you"
+  ]
+ },
+ {
   "version": "0.3.0",
   "date": "Dec 1, 2026",
   "title": "Online play, WOLFRAM, Team Brawl",

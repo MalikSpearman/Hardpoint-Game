@@ -354,6 +354,19 @@
 <div id="capsule"><div class="cm"><div class="cm-globe" id="cmGlobe"></div><div class="cm-body"><button class="cm-crank" id="cmCrank" aria-label="Turn the crank"></button><div class="cm-label">1 TOKEN / TURN</div><div class="cm-chute"></div><div class="cm-ball" id="cmBall"></div></div></div>
 <div class="cm-side"><h2>CAPSULE <span>MACHINE</span></h2><p>Win matches to earn tokens. Every turn drops a capsule with a part from the Wave 1 toy lines. The capsule colour shows its rarity.</p><div class="cm-q" id="cmQ"></div>
 <div class="cm-prize" id="cmPrize"></div><div class="cm-btns"><button class="btn" id="cmTurn">TURN THE CRANK</button><button class="btn alt" id="cmClose">BACK</button></div></div></div>
+<style id="ko-vol">
+#volbox{display:flex;flex-direction:column;gap:10px;margin:6px auto 18px;width:min(520px,90vw)}
+#volbox .vrow{display:grid;grid-template-columns:110px 46px 1fr 46px 54px;align-items:center;gap:10px}
+#volbox b{font:800 18px/1 'Barlow Condensed',sans-serif;letter-spacing:.16em;color:#f7f7f2;text-align:left}
+#volbox i{font:800 18px/1 'Barlow Condensed',sans-serif;font-style:normal;color:#ffd400;text-align:right}
+#volbox .vb{padding:0 !important;height:40px;min-width:0 !important;font-size:24px !important;line-height:1 !important}
+#volbox input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:14px;border-radius:7px;background:linear-gradient(90deg,#ffd400 var(--v,100%),#2a2f3a var(--v,100%));outline:none;cursor:pointer;border:2px solid rgba(255,255,255,.18)}
+#volbox input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:#fff;border:4px solid #ffd400;box-shadow:0 3px 0 #8a7300}
+#volbox input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#fff;border:4px solid #ffd400}
+#soundpop{position:fixed;inset:0;z-index:70;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(8,9,14,.78)}
+#soundpop h3{margin:0;font:400 46px/1 'Luckiest Guy','Barlow Condensed',sans-serif;color:#ffd400;letter-spacing:.06em;text-shadow:3px 4px 0 #1a1030}
+#soundpop .slot{background:#1b1f27;border:2px solid rgba(255,255,255,.12);border-radius:18px;padding:18px 22px 4px}
+</style>
 <style id="ko-theme">
 /* ───── KNOCKOFFS! theme: Rivals-clean layout, toy-plastic materials ───── */
 :root { --p1:#ffd400; --p2:#3fb7ff; --ink:#f7f7f2; --dim:#a9b0bc; --bg:#0f1115; --kp:#1b1f27; --kp2:#242a35; --ky:#ffd400; --kgl:linear-gradient(180deg,rgba(255,255,255,.42),rgba(255,255,255,0) 52%); }
