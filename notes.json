@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.3.3",
+  "date": "Dec 2, 2026",
+  "title": "Versus-style HUD",
+  "items": [
+   "New HUD: player card with portrait, big HP number, blue boost sections (one per combo dash), Overdrive bar and part status",
+   "Ability panel with cooldown fills and keycaps, Overdrive hexagon, gun and strike cards (strike shows charge level)",
+   "Lock-on box around your target with a gold damage trail and stagger bar, greys out when blocked",
+   "Radar, target list and kill feed in the top right; score plates and timer up top",
+   "HUD scales up on big monitors and moves out of the touch controls on phones"
+  ]
+ },
+ {
   "version": "0.3.2",
   "date": "Dec 1, 2026",
   "title": "Rollback for every mode, air chases, charge finishers for every arm",
