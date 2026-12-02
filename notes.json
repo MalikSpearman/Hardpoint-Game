@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.4",
+  "date": "Dec 2, 2026",
+  "title": "New main menu, workbench garage, room lobby",
+  "items": [
+   "New main menu: key art with a mode list, rival card, tabs for Garage, Pilots, Capsules and Settings",
+   "Garage rebuilt as a hobby workbench: part cards linked to the robo, a part row with stat previews, Loadout and Pilot tabs, drag to rotate",
+   "Online room lobby: blue and red teams, room code with copy, host rules panel, ready count, controller support",
+   "Esc or Circle in the garage goes back to the menu"
+  ]
+ },
+ {
   "version": "0.3.3",
   "date": "Dec 2, 2026",
   "title": "Versus-style HUD",
