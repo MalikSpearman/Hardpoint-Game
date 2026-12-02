@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.7",
+  "date": "Dec 2, 2026",
+  "title": "Clean blade arcs",
+  "items": [
+   "New Blade Arc trails: smooth crescent smears that follow the real blade through every swing, with a crisp white cutting edge",
+   "Big charged swings add after-image blades and tip chips",
+   "All stylized effects now have clean, antialiased edges (no jagged or broken white streaks on thin or side-on effects)",
+   "Fewer particles during melee: no more burst cloud on every strike"
+  ]
+ },
+ {
   "version": "0.3.6",
   "date": "Dec 2, 2026",
   "title": "Flowing combos & kicks",
