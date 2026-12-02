@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.3.6",
+  "date": "Dec 2, 2026",
+  "title": "Items",
+  "items": [
+   "Items are here: 30 toy items drop into Free Play, 2P Versus and Team Brawl",
+   "Press E to grab an item, E again to throw or use it. One item at a time",
+   "Throwables (bouncy ball, snow globe, water balloon, chatter teeth…), traps (spring box, sand pit, pull-back car), buffs (batteries, stickers, golden batteries) and rares (remote control, magnifying glass, toy box airdrop)",
+   "New ITEMS menu in the garage: turn items on or off, pick a spawn frequency, and switch any item on or off",
+   "CPU fighters grab and use items too"
+  ]
+ },
+ {
   "version": "0.3.5",
   "date": "Dec 2, 2026",
   "title": "Versus-style melee",
