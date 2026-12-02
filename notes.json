@@ -2,6 +2,21 @@
  {
   "version": "0.3.6",
   "date": "Dec 2, 2026",
+  "title": "Flowing combos & kicks",
+  "items": [
+   "Melee combo strings now play as one continuous animation: each strike flows out of the last one's follow-through instead of snapping back to a stance",
+   "Fixed: the hand-made melee animations weren't actually playing in matches (they fell back to the stock sword swing)",
+   "Anime blade trails follow the real blade through every swing; kicks leave a streak too",
+   "Fist arms get real martial-arts strings: Neko Claws kick (roundhouse, somersault, heel drop, leg sweep, spin kick, flying knee), Guard Gauntlet mixes in kicks, Bulwark Shield gets a push kick, heavy arms punch with a new jab/hook/uppercut/backfist set",
+   "Lighter hit effects on normal hits so you can see the moves; launchers and finishers keep the big bursts",
+   "Launcher: full controller support (Xbox, PlayStation incl. Bluetooth, Switch Pro, 8BitDo) and the game takes controller focus when it opens",
+   "Performance: fewer shadow draws, a lighter HUD, no stutter on the first swing or first hit",
+   "Online: fixed an occasional desync introduced by the new melee effects"
+  ]
+ },
+ {
+  "version": "0.3.6",
+  "date": "Dec 2, 2026",
   "title": "Items",
   "items": [
    "Items are here: 30 toy items drop into Free Play, 2P Versus and Team Brawl",
