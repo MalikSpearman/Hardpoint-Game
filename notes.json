@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.3.0",
+  "date": "Dec 1, 2026",
+  "title": "Online play, WOLFRAM, Team Brawl",
+  "items": [
+   "Online: host a room, share the 5-letter code - Versus (1v1, 2v2, 3v3, 1v1v1, 1v1v1v1), Rogue co-op and Royale",
+   "Team Brawl: team and free-for-all Versus against bots",
+   "New pilot WOLFRAM (Iron Hound) with the Wreck Iron sledge and REDLINE",
+   "Step cancel: after a hit, Boost + left/right side-steps and you can keep the string going",
+   "New boost, step and footstep sounds; new awakening aura"
+  ]
+ },
+ {
   "version": "0.2.1",
   "date": "Dec 1, 2026",
   "title": "Controls fix + hit feedback",
