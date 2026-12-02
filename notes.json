@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.2",
+  "date": "Dec 1, 2026",
+  "title": "Rollback for every mode, air chases, charge finishers for every arm",
+  "items": [
+   "Rogue co-op and Royale now use rollback netcode too, like Versus",
+   "After your launcher, press Jump to air-dash up after them, then keep striking; side-steps still cost boost",
+   "Every melee arm has its own charged finisher (hold strike through the first swing)",
+   "Pause works in solo matches even with an online room still open"
+  ]
+ },
+ {
   "version": "0.3.1",
   "date": "Dec 1, 2026",
   "title": "Rollback netcode, charge attacks, online garage",
