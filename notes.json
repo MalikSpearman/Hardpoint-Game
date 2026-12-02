@@ -8,6 +8,19 @@
    "Garage rebuilt as a hobby workbench: part cards linked to the robo, a part row with stat previews, Loadout and Pilot tabs, drag to rotate",
    "Online room lobby: blue and red teams, room code with copy, host rules panel, ready count, controller support",
    "New arenas: Sandbox, Clearance Aisle, Breakfast Table, Rug Raceway, Living Room",
+   "Rogue bestiary: 10 toy enemies, elite affixes, a mini-boss per region, 7 themed regions",
+   "New sword and axe swings, counter stance and air pose"
+  ]
+ },
+ {
+  "version": "0.3.4",
+  "date": "Dec 2, 2026",
+  "title": "New main menu, workbench garage, room lobby, new arenas",
+  "items": [
+   "New main menu: key art with a mode list, rival card, tabs for Garage, Pilots, Capsules and Settings",
+   "Garage rebuilt as a hobby workbench: part cards linked to the robo, a part row with stat previews, Loadout and Pilot tabs, drag to rotate",
+   "Online room lobby: blue and red teams, room code with copy, host rules panel, ready count, controller support",
+   "New arenas: Sandbox, Clearance Aisle, Breakfast Table, Rug Raceway, Living Room",
    "Rogue bestiary: 10 toy enemies, elite affixes, a mini-boss per region, 7 themed regions"
   ]
  },
