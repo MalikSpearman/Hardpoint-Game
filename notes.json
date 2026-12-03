@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.21",
+  "date": "Dec 3, 2026",
+  "title": "Rush Chase and combo boost",
+  "items": [
+   "Combo boost: press Boost when a hit lands (or after a launcher) to dash into the enemy and keep comboing, up to 3 times per combo.",
+   "Rush Chase: if a charged strike knocks them flying, tap L2 (U) to break the sound barrier, sprint them down and finish the combo on arrival.",
+   "Impact feel: hit-stop weights, camera kicks and impact frames on finishers (Sparking Zero / Gundam Versus rules).",
+   "New effects: sonic boom, speed rings, afterimages and sprint footsteps."
+  ]
+ },
+ {
   "version": "0.3.20",
   "date": "Dec 3, 2026",
   "title": "Assembly garage",
