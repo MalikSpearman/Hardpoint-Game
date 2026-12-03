@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.18",
+  "date": "Dec 3, 2026",
+  "title": "Backyard Royale and boost effects",
+  "items": [
+   "Battle Royale has a new map: the house and its open garage (car, hobby desk you can climb, packages, toy corner) opening onto a backyard with a kiddie pool, picnic, veggie garden, sandbox castle and a wooden playset",
+   "Heal pads all over the Royale map, more repair kits in crates, and bots go looking for heals",
+   "Versus toy items now show up as loot in offline Royale",
+   "New boost effects: jet, rocket, ion, spring, turbo and overdrive, picked by each fighter's back unit and legs, plus boost trails and an empty-tank sputter"
+  ]
+ },
+ {
   "version": "0.3.17",
   "date": "Dec 3, 2026",
   "title": "Move Editor (build tool)",
