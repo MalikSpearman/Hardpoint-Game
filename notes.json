@@ -2,6 +2,16 @@
  {
   "version": "0.3.22",
   "date": "Dec 3, 2026",
+  "title": "Top nav & full settings",
+  "items": [
+   "The top bar (Play, Garage, Pilots, Capsules, Settings) now stays on every menu screen; L1/R1 or Q/E change pages, L2/R2 or Tab change a screen's own tabs",
+   "Settings is a full page: V-Sync, field of view, shadow quality, ambient occlusion, anti-aliasing, mono audio, mute in background, pause when unfocused, vibration strength, stick deadzone, keyboard rebinding",
+   "New Accessibility tab: colour filters for colour blindness, high-contrast HUD, menu & text size, HUD size, reduced flashing, reduced camera motion"
+  ]
+ },
+ {
+  "version": "0.3.22",
+  "date": "Dec 3, 2026",
   "title": "Rin's new moves and the dive kick",
   "items": [
    "Rin's Guard Gauntlet and Karate strings now use a different strike for every move: snap kick, rising-kick launcher, roundhouse, spinning back kick, rising hook, dropping dash kick and a push-kick charged strike.",
