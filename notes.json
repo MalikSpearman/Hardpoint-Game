@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.3.13",
+  "date": "Dec 3, 2026",
+  "title": "New strike effects",
+  "items": [
+   "Pack combo strings now fire new toon strike effects at every hit: swing arcs that follow the real swing, thrust beams, kick arcs, launch and spike cuts, ground breaks on slams, charged-hit bursts and finisher stars."
+  ]
+ },
+ {
   "version": "0.3.12",
   "date": "Dec 3, 2026",
   "title": "Loading Dock",
