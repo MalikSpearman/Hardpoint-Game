@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.3.17",
+  "date": "Dec 3, 2026",
+  "title": "Move Editor (build tool)",
+  "items": [
+   "A temporary Move Editor for building each arm's movesets: Ctrl+Shift+M from the menu or garage. Pick animations and effects per strike, preview on a dummy, approve arms, and share the code."
+  ]
+ },
+ {
   "version": "0.3.16",
   "date": "Dec 3, 2026",
   "title": "Combo fixes and Aurelia's axe",
