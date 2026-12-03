@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.3.9",
+  "date": "Dec 2, 2026",
+  "title": "AX-07",
+  "items": [
+   "New fighter: AX-07, a bootleg hero mobile suit with a pink beam saber, beam rifle and shield",
+   "His own boost dashes in four directions: side- and back-steps keep him facing the target, Gundam Versus-style",
+   "His first two beam-saber slashes are his own; the rest of his string is the Beam Saber set",
+   "Pink beam rifle shots and his ultimate, FULL BURST SLASH",
+   "Boost Brawler passive: side-steps cost 40% less boost"
+  ]
+ },
+ {
   "version": "0.3.8",
   "date": "Dec 2, 2026",
   "title": "CHROMA RED",
