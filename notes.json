@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.3.15",
+  "date": "Dec 3, 2026",
+  "title": "Training mode, Versus air game and the whole cast on pack moves",
+  "items": [
+   "Training mode: a dummy that never goes down (stand, jump, counter or fight back), your arm's combo routes on screen and a combo counter.",
+   "Every pilot now moves on the bought animation packs: weapon stances, run, dodge, hits, knockdown and kip-up.",
+   "Air game: boosting flies the way you dash, air shots aim up, level or down at the target, and hovers lean the way you drift.",
+   "Parries clang: a guard pose, a deflect spark aimed back at the attacker and a block flinch.",
+   "New laser gun, blast, beam, shock and super sounds; finisher flashes no longer hide the fighters."
+  ]
+ },
+ {
   "version": "0.3.14",
   "date": "Dec 3, 2026",
   "title": "Combat sounds, juggles and CHROMA RED on pack moves",
