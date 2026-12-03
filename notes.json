@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.22",
+  "date": "Dec 3, 2026",
+  "title": "Rin's new moves and the dive kick",
+  "items": [
+   "Rin's Guard Gauntlet and Karate strings now use a different strike for every move: snap kick, rising-kick launcher, roundhouse, spinning back kick, rising hook, dropping dash kick and a push-kick charged strike.",
+   "Dive kick: in the air, hold toward the enemy and press strike to dive-kick them. A hit bounces you into your air string; a miss leaves you open on landing."
+  ]
+ },
+ {
   "version": "0.3.21",
   "date": "Dec 3, 2026",
   "title": "Settings menu & smoother walking",
