@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.20",
+  "date": "Dec 3, 2026",
+  "title": "Assembly garage",
+  "items": [
+   "The garage is now an Armored Core-style Assembly screen: pick a slot on the left, browse parts on the right and see them on your robo with every stat's change",
+   "The camera moves in on the slot you're working on; L1/R1 switch between Assembly, Limbs, Pilot and Match",
+   "Controller: the main menu, capsule machine and pause menu are fully navigable with a pad"
+  ]
+ },
+ {
   "version": "0.3.19",
   "date": "Dec 3, 2026",
   "title": "Controller fix",
