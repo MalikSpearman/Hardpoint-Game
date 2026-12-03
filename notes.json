@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.11",
+  "date": "Dec 2, 2026",
+  "title": "Combo strings",
+  "items": [
+   "Every melee arm now plays a real combo string from the new animation packs: one smooth take from first hit to finisher, holding each follow-through until your next press, ending on the animator's own recovery.",
+   "Each arm has its own ground, air, side, launcher, dash, charge and ground-slam moves: sabers, katanas, greatswords, axes and claws, martial-arts gauntlets, shields, lances and whips.",
+   "CHROMA RED: katana slashes into a flying kick, roundhouse kicks, a hovering gun stance, flying boost dash and mid-air shots, and a kip-up."
+  ]
+ },
+ {
   "version": "0.3.10",
   "date": "Dec 2, 2026",
   "title": "AX-07 fists",
