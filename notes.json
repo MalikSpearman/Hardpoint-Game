@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.3.14",
+  "date": "Dec 3, 2026",
+  "title": "Combat sounds, juggles and CHROMA RED on pack moves",
+  "items": [
+   "Strike sounds: every pack combo strike whooshes just before contact and lands with its own impact (cuts, stabs, kicks, launchers, spikes, ground breaks, charged hits, finishers).",
+   "Heavier hits freeze a little longer and finishers, launchers and charged hits lean the camera in.",
+   "After a launcher, press strike again to boost up after them; air spikes bounce off a cracking floor.",
+   "The AI now mixes sweeps, rising slashes, slams and charged hits into its combos.",
+   "CHROMA RED moves on the bought animation packs: stance, run, dodge, landing, boost, hits, knockdown and kip-up."
+  ]
+ },
+ {
   "version": "0.3.13",
   "date": "Dec 3, 2026",
   "title": "New strike effects",
