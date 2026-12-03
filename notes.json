@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.23",
+  "date": "Dec 3, 2026",
+  "title": "Charge any hit",
+  "items": [
+   "Hold strike on any ground hit to charge the next hit in your string. A charged hit that lands knocks them flying and sets up the Rush Chase.",
+   "Rin keeps her original three-hit string; her side, back and dash moves are new.",
+   "The training bot no longer awakens, bursts or uses ultimates."
+  ]
+ },
+ {
   "version": "0.3.22",
   "date": "Dec 3, 2026",
   "title": "Top nav & full settings",
