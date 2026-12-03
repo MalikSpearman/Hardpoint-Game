@@ -2,6 +2,17 @@
  {
   "version": "0.3.21",
   "date": "Dec 3, 2026",
+  "title": "Settings menu & smoother walking",
+  "items": [
+   "New SETTINGS menu (main menu, garage, pause): window mode, standard window sizes, monitor, frame cap, graphics quality, render scale, shadows, bloom, brightness, volumes, camera shake, damage numbers, controller vibration, HUD size, controls list",
+   "Walking no longer stutters on 120/144 Hz screens or uneven frame timing; shadows update every frame; steadier auto resolution",
+   "The desktop app remembers fullscreen, your window size and the launcher's size",
+   "Needle gun darts are bigger and easier to see"
+  ]
+ },
+ {
+  "version": "0.3.21",
+  "date": "Dec 3, 2026",
   "title": "Rush Chase and combo boost",
   "items": [
    "Combo boost: press Boost when a hit lands (or after a launcher) to dash into the enemy and keep comboing, up to 3 times per combo.",
