@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.12",
+  "date": "Dec 3, 2026",
+  "title": "Loading Dock",
+  "items": [
+   "New arena: LOADING DOCK, a taped-off staging bay on the knockoff distributor's warehouse floor, with real-size cartons and pallets to fight over and a new Rogue region.",
+   "Every melee arm now has its own specials (air string, slam, side string, launcher, dash and charge), and robots stand in their weapon's guard.",
+   "New hit flinches and a kip-up get-up for the robots.",
+   "Faster download: the models are compressed, 53 MB down to 29 MB."
+  ]
+ },
+ {
   "version": "0.3.11",
   "date": "Dec 2, 2026",
   "title": "Combo strings",
