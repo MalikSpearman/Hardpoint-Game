@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.10",
+  "date": "Dec 2, 2026",
+  "title": "AX-07 fists",
+  "items": [
+   "AX-07 now grips his beam saber and beam rifle in closed fists (no more open hands)",
+   "His moves are re-aimed so the fist points each weapon where it should",
+   "Swap out his saber or rifle arm in the garage and the fist and weapon go with it"
+  ]
+ },
+ {
   "version": "0.3.9",
   "date": "Dec 2, 2026",
   "title": "AX-07",
