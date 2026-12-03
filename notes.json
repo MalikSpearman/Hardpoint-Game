@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.19",
+  "date": "Dec 3, 2026",
+  "title": "Controller fix",
+  "items": [
+   "Bluetooth controllers on Mac: the game and launcher now use the controller you're actually pressing, instead of always the first slot (Macs can list a phantom or duplicate gamepad there)",
+   "Press F8 in the launcher or the game for a controller check that shows every controller the app can see, live"
+  ]
+ },
+ {
   "version": "0.3.18",
   "date": "Dec 3, 2026",
   "title": "Backyard Royale and boost effects",
