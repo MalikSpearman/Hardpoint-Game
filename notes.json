@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.3.25",
+  "date": "Dec 3, 2026",
+  "title": "AX-07's rifle is back",
+  "items": [
+   "AX-07 holds his own Meshy beam rifle again, with his right fist and shield back (they were hidden by a renamed model part)"
+  ]
+ },
+ {
   "version": "0.3.24",
   "date": "Dec 3, 2026",
   "title": "AX-07 rework & cleaner weapons",
