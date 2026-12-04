@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.32",
+  "date": "Dec 3, 2026",
+  "title": "Black-screen fix and point-blank wind-up",
+  "items": [
+   "Fixed a black screen that could happen on big hits (Frost's charged strikes): bad bright pixels are cleaned up before the glow.",
+   "The R2 point-blank finisher now raises the gun for a beat before it fires."
+  ]
+ },
+ {
   "version": "0.3.31",
   "date": "Dec 3, 2026",
   "title": "Joe Commando joins",
