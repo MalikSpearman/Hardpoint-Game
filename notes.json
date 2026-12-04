@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.50",
+  "date": "Dec 4, 2026",
+  "title": "Gunplay upgrade",
+  "items": [
+   "Guns hit 30% harder, fire faster bullets and reload sooner",
+   "A shot that lands during an enemy's melee wind-up stops it",
+   "Every hit slows and shoves the target for a moment",
+   "Hit markers, a confirm tick that climbs with your combo, bigger muzzle flashes, screen kick and brass shell casings"
+  ]
+ },
+ {
   "version": "0.3.49",
   "date": "Dec 4, 2026",
   "title": "Two-handed cleaver and circling boosts",
