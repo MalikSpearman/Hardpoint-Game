@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.49",
+  "date": "Dec 4, 2026",
+  "title": "Two-handed cleaver and circling boosts",
+  "items": [
+   "Ichiberry holds and swings the Reaper Cleaver two-handed; his face no longer squeezes when he turns his head.",
+   "Everyone gets AX-07's circling ground boost, facing the opponent.",
+   "Garage: Crescent Katana and Reaper Cleaver fill both hands; the other hand greys out and shows the same weapon.",
+   "Skipjet: Gatling Coil's BOING! finisher always lands and opens the rush."
+  ]
+ },
+ {
   "version": "0.3.48",
   "date": "Dec 4, 2026",
   "title": "Cleaner melee impacts",
