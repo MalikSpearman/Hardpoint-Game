@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.30",
+  "date": "Dec 3, 2026",
+  "title": "Charged shots and partner rush",
+  "items": [
+   "Every gun has a signature charged shot (hold gun): Rail Shot, Mega Shell, Nova Orb, Breaker Spread, Hornet Storm or Full-Auto Storm. A charged hit knocks them flying and opens the Rush Chase.",
+   "Perfect shots: fire right as your reload finishes (listen for the tick) for 30% more damage.",
+   "Partner rush: if your teammate's charged hit opens a rush and you're locked on within 16 m, you can take it with L2. They keep flying the way the hit sent them."
+  ]
+ },
+ {
   "version": "0.3.29",
   "date": "Dec 3, 2026",
   "title": "Prism Fan & flashier Hero Slash",
