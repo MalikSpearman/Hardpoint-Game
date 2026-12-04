@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.52",
+  "date": "Dec 4, 2026",
+  "title": "Toy poses, frame meter, balance",
+  "items": [
+   "Skipjet, Bitbolt, Wishbell and Snapback no longer twist in their standing pose",
+   "Bosses hit about 20% softer; gun damage trimmed (1.3x to 1.15x)",
+   "FPS readout now shows the GPU in use, render size, anti-aliasing, GPU and CPU time per frame and hitches",
+   "Installer builds retry automatically when GitHub doesn't start the Mac build"
+  ]
+ },
+ {
   "version": "0.3.51",
   "date": "Dec 4, 2026",
   "title": "Rogue duels and boosting",
