@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.3.29",
+  "date": "Dec 3, 2026",
+  "title": "Gunplay feel and gun combos",
+  "items": [
+   "Every gun now has weight: recoil, pushback on heavy guns, layered firing sounds, a hit pause, hit flash, shudder and armour chips on the target.",
+   "Juggle shots: shooting an airborne enemy keeps them up.",
+   "Shot cancel: boost right after shooting to halve your reload.",
+   "Shot into strike: press strike just after a shot lands to dash straight in and start a string.",
+   "Point blank: press gun during a connecting strike string to blast them away and open the Rush Chase."
+  ]
+ },
+ {
   "version": "0.3.28",
   "date": "Dec 3, 2026",
   "title": "AX-07 fires faster",
