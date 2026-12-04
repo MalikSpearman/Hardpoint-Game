@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.3.51",
+  "date": "Dec 4, 2026",
+  "title": "Rogue duels and boosting",
+  "items": [
+   "Fixed: holding the trigger no longer fires an extra beam when you let go (only signature charge guns charge)",
+   "Rogue: a 1v1 DUEL door is guaranteed in every region; it can no longer be replaced by the shop or repair bay",
+   "Rogue: enemies hit 15% softer, bosses have 10% less health, and enemies can't keep you in a combo forever",
+   "Enemy pilots boost-circle you in bursts, Gundam Versus style",
+   "Feet stay on the floor and point forward; sword charge glow runs along the blade"
+  ]
+ },
+ {
   "version": "0.3.50",
   "date": "Dec 4, 2026",
   "title": "Gunplay upgrade",
