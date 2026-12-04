@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.34",
+  "date": "Dec 3, 2026",
+  "title": "Fair medics, garage camera, AX-07 flight",
+  "items": [
+   "Rogue: a wave has at most one Patch Medic, and medics no longer heal each other.",
+   "Royale: the garage keeps the normal third-person camera instead of locking top-down.",
+   "AX-07: air boosts keep him facing the target, Gundam style, with a pose for each direction."
+  ]
+ },
+ {
   "version": "0.3.33",
   "date": "Dec 3, 2026",
   "title": "Chroma's stance, Joe's gear, cleaner charges",
