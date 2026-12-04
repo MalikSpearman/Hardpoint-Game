@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.23",
+  "date": "Dec 3, 2026",
+  "title": "Combo damage falloff",
+  "items": [
+   "Combos now fall off by hit weight: gun shots and ult hits count less, launchers and finishers more; floors at 30% and 20% past 12 hits",
+   "Punish, counter and charged-strike openers deal 110%; gun and bomb openers 85%",
+   "Ultimates keep at least 60% and string finishers 50%; one combo past 35% of a health bar deals half after that",
+   "The combo counter shows the next hit's damage %"
+  ]
+ },
+ {
   "version": "0.3.24",
   "date": "Dec 3, 2026",
   "title": "Controller cursor",
