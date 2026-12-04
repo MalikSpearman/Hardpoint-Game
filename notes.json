@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.27",
+  "date": "Dec 3, 2026",
+  "title": "Bigger Full Burst Cannon",
+  "items": [
+   "AX-07's Full Burst Cannon blast is much bigger (radius 9, up from 5.8) with a bigger charging ball",
+   "Its aim reticle now shows the true blast size"
+  ]
+ },
+ {
   "version": "0.3.26",
   "date": "Dec 3, 2026",
   "title": "Plastic toy joints",
