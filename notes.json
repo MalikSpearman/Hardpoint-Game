@@ -1,5 +1,18 @@
 [
  {
+  "version": "0.3.28",
+  "date": "Dec 3, 2026",
+  "title": "Items on controller, new ults, toy wrists",
+  "items": [
+   "Items on controller: TRIANGLE picks up the item at your feet and uses it while held, with an on-screen prompt",
+   "Zakuro's Mono-Eye Mortar: aim a big X, then 17 shells rain down it",
+   "Kaito's Phantom Barrage lands every bullet and the bolts are bigger and flashier",
+   "Rush Chase costs one boost notch",
+   "Hands stay straight like a toy's instead of folding inward",
+   "Chroma Red: default idle, run and boost; his back launcher really jumps with the flip"
+  ]
+ },
+ {
   "version": "0.3.29",
   "date": "Dec 3, 2026",
   "title": "Gunplay feel and gun combos",
