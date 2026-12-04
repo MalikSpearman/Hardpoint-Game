@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.48",
+  "date": "Dec 4, 2026",
+  "title": "Cleaner melee impacts",
+  "items": [
+   "Every melee hit now has one impact sized by how hard it is (light, heavy, finisher), in the attacker's colour, flying the way the blow sends them.",
+   "No more glowing blobs on dashes and lunges, no doubled slashes or stacked flashes."
+  ]
+ },
+ {
   "version": "0.3.47",
   "date": "Dec 4, 2026",
   "title": "Gatling Coil and freer movement",
