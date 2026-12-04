@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.36",
+  "date": "Dec 3, 2026",
+  "title": "Bare-frame Rogue and cast duels",
+  "items": [
+   "Rogue: pick only your pilot and start on a bare frame; each cleared fight salvages a part, part caches fill empty slots first, and fights get tougher as you gear up.",
+   "Rogue: 1v1 duels against evenly matched cast pilots. Win one to take any of their parts on top of the usual upgrade."
+  ]
+ },
+ {
   "version": "0.3.35",
   "date": "Dec 3, 2026",
   "title": "AX-07 air dash for everyone, no stray charge beam",
