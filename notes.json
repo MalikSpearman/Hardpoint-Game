@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.3.26",
+  "date": "Dec 3, 2026",
+  "title": "Neutral charges, air charges and side-steps",
+  "items": [
+   "Every melee weapon has its own neutral charge attack (hold strike): rocket fists, beam crescents, ground quakes, ice lines, sweeps, lunges and more. All launch into the Rush Chase.",
+   "Aurelia's Inferno Guillotine: a spinning fire swing that flings flame blades outward.",
+   "Air charged strikes: hold strike in an air string to charge, then Rush Chase through the air.",
+   "Air side-step: in an air string, hold left or right and strike to boost round them into a side strike.",
+   "Counters now stun for 2 seconds."
+  ]
+ },
+ {
   "version": "0.3.25",
   "date": "Dec 3, 2026",
   "title": "AX-07's rifle is back",
