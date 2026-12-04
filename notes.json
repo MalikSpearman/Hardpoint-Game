@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.24",
+  "date": "Dec 3, 2026",
+  "title": "AX-07 rework & cleaner weapons",
+  "items": [
+   "AX-07 holds his Beam Rifle in his own hand (no more arm-cannon shell), glides on a low hover when boosting on the ground, fires bigger pink bolts with a laser sound, and his charge shot is pink too",
+   "Swords, sabers and axes point forward when running (they used to trail behind)",
+   "Smoother beam saber trail and swing blends",
+   "Charging a gun now shows only the ball of light at the muzzle"
+  ]
+ },
+ {
   "version": "0.3.23",
   "date": "Dec 3, 2026",
   "title": "Combo damage falloff",
