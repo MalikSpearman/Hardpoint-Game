@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.3.24",
+  "date": "Dec 3, 2026",
+  "title": "Controller cursor",
+  "items": [
+   "The mouse cursor hides while you play with a controller and comes back when you move the mouse."
+  ]
+ },
+ {
   "version": "0.3.23",
   "date": "Dec 3, 2026",
   "title": "Charge any hit",
