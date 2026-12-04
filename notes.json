@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.41",
+  "date": "Dec 4, 2026",
+  "title": "Gun freeze fix",
+  "items": [
+   "Fixed guns freezing the game: aiming no longer throws an error every frame, and effects no longer recompile shaders every shot",
+   "Charge shots are back for every gun: hold to charge after the shot fires",
+   "Skipjet's Coil Fist now throws real punch combos"
+  ]
+ },
+ {
   "version": "0.3.40",
   "date": "Dec 4, 2026",
   "title": "Air recovery",
