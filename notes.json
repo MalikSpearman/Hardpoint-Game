@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.40",
+  "date": "Dec 4, 2026",
+  "title": "Air recovery",
+  "items": [
+   "After a second of airborne hitstun with no new hit, fighters flip out of it in mid-air (brief invulnerability, the combo ends)",
+   "Jump, boost and air dash work right after the flip; presses made during it are buffered"
+  ]
+ },
+ {
   "version": "0.3.39",
   "date": "Dec 4, 2026",
   "title": "Snapback and Tsukihime join",
