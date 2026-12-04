@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.35",
+  "date": "Dec 3, 2026",
+  "title": "AX-07 air dash for everyone, no stray charge beam",
+  "items": [
+   "Every fighter's air dash now uses AX-07's Gundam-style boost (forward, back, left and right), replacing the head-first dive.",
+   "Holding the gun button no longer builds a charge and fires an extra big beam when you let go."
+  ]
+ },
+ {
   "version": "0.3.34",
   "date": "Dec 3, 2026",
   "title": "Fair medics, garage camera, AX-07 flight",
