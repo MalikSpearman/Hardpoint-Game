@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.33",
+  "date": "Dec 3, 2026",
+  "title": "Chroma's stance, Joe's gear, cleaner charges",
+  "items": [
+   "Holding strike from neutral now goes straight into the charge — no jab first. A quick tap still jabs.",
+   "Chroma Red has a new idle: a ready stance with the blade up at his side, blaster hanging low and fists facing in (no more broken-shoulder arms-out pose).",
+   "Joe Commando's rifle and knife are much bigger."
+  ]
+ },
+ {
   "version": "0.3.32",
   "date": "Dec 3, 2026",
   "title": "Black-screen fix and point-blank wind-up",
