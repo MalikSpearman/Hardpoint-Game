@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.3.46",
+  "date": "Dec 4, 2026",
+  "title": "Toy rigs fixed",
+  "items": [
+   "Fixed the new toy pilots tearing apart: Skipjet, Snapback, Tsukihime, Bitbolt, Wishbell and Ichiberry keep their own rigs, so heads, pads and hair stay on"
+  ]
+ },
+ {
   "version": "0.3.45",
   "date": "Dec 4, 2026",
   "title": "No more box cracks",
