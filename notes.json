@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.37",
+  "date": "Dec 3, 2026",
+  "title": "Toy enemies remade",
+  "items": [
+   "All 10 toy enemies rebuilt as detailed 3D toys, plus 6 new enemies: Blender Bot, Egg Timer, Barcode Drone, Sprinkler Sentry, Gnome Knight, Brick Golem",
+   "Toy enemies are fully animated: walking, wind-ups, strikes, recoil, hit reactions and their own gimmicks (springs, wheels, propellers, spinning jars)",
+   "Toy enemies blow apart into plastic pieces when KO'd in Rogue runs",
+   "New Price Scanner and Zoomer models"
+  ]
+ },
+ {
   "version": "0.3.36",
   "date": "Dec 3, 2026",
   "title": "Bare-frame Rogue and cast duels",
