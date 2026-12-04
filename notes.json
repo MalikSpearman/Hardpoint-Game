@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.3.28",
+  "date": "Dec 3, 2026",
+  "title": "AX-07 fires faster",
+  "items": [
+   "AX-07's rifle fires 33% faster."
+  ]
+ },
+ {
   "version": "0.3.27",
   "date": "Dec 3, 2026",
   "title": "Bigger Full Burst Cannon",
