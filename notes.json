@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.3.45",
+  "date": "Dec 4, 2026",
+  "title": "No more box cracks",
+  "items": [
+   "Fighters can no longer fall into narrow gaps between boxes and get stuck (Loading Dock and every Rogue room)."
+  ]
+ },
+ {
   "version": "0.3.44",
   "date": "Dec 4, 2026",
   "title": "Ichiberry joins",
