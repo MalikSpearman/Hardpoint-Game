@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.54",
+  "date": "Dec 5, 2026",
+  "title": "Toy stances, boost run, lighter shot stun",
+  "items": [
+   "Skipjet, Bitbolt, Wishbell and Snapback stand in their own guard pose (no more bent library idle)",
+   "Boosting on the ground is a boost run for every pilot; the Gundam flight is air-only",
+   "Shot hit stun halved"
+  ]
+ },
+ {
   "version": "0.3.53",
   "date": "Dec 5, 2026",
   "title": "Toy runs, reel pulls, burst shockwave",
