@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.53",
+  "date": "Dec 5, 2026",
+  "title": "Toy runs, reel pulls, burst shockwave",
+  "items": [
+   "Skipjet, Bitbolt, Wishbell and Snapback run with their own Meshy runs",
+   "Pull abilities (Gravity Well, Tractor Beam) reel the target in fast instead of teleporting",
+   "Rin's Scrap Vulcan charges again (big barrage)",
+   "Awakening burst sends a shockwave that knocks nearby enemies down so it can't be followed straight into a combo"
+  ]
+ },
+ {
   "version": "0.3.52",
   "date": "Dec 4, 2026",
   "title": "Toy poses, frame meter, balance",
