@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.64",
+  "date": "Dec 6, 2026",
+  "title": "Royale sound by distance, jump fix",
+  "items": [
+   "Royale: you only hear what is near you. Footsteps carry a short way, gunfire farther, explosions farthest",
+   "Royale: your screen no longer shakes from fights you are not in, and far-off effects are not drawn",
+   "Fixed: an Off-hand gun arm switched off jump and charge",
+   "Royale: less stutter during play"
+  ]
+ },
+ {
   "version": "0.3.63",
   "date": "Dec 6, 2026",
   "title": "AIRBRAKE joins",
