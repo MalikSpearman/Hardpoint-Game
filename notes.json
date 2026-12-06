@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.65",
+  "date": "Dec 6, 2026",
+  "title": "Sandbox: Unreal backyard",
+  "items": [
+   "The Sandbox now sits in a real backyard rendered in Unreal: house, picket fence, trees and planting beds behind the ring",
+   "Bright midday lighting shared by the backdrop and the arena; shadows lifted and cool instead of navy",
+   "Robots and props reflect and pick up light from the backyard sky",
+   "Grass now runs all the way to the fence and the house"
+  ]
+ },
+ {
   "version": "0.3.64",
   "date": "Dec 6, 2026",
   "title": "Royale sound by distance, jump fix",
