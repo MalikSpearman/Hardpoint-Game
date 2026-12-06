@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.70",
+  "date": "Dec 6, 2026",
+  "title": "Quick recovery, Rogue loadout",
+  "items": [
+   "Falls are shorter: you flip out of air hitstun after 0.7 s and get up from the floor faster",
+   "Press Circle (Shift) during a fall to quick-recover: flip out in the air or roll up off the floor (costs one boost)",
+   "Rogue runs: press Select or the touchpad (C on keyboard) to pause and see your full loadout, every stat and bonus, set bonuses and boons"
+  ]
+ },
+ {
   "version": "0.3.69",
   "date": "Dec 6, 2026",
   "title": "Charges ride the weapon",
