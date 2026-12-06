@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.56",
+  "date": "Dec 5, 2026",
+  "title": "PC performance + GPU check",
+  "items": [
+   "Anti-aliasing only on the 3D scene, not every post-processing pass; render size capped near 1440p on High and 4K on Ultra",
+   "New GPU check: press F4 in a match to see what costs the most on your PC"
+  ]
+ },
+ {
   "version": "0.3.55",
   "date": "Dec 5, 2026",
   "title": "Fairer Rogue, phone menu",
