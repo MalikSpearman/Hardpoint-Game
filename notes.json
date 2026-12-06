@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.3.60",
+  "date": "Dec 6, 2026",
+  "title": "Toy bot moves",
+  "items": [
+   "Toy bots' attacks, jumps, dodges, hit reactions and knockdowns are now fitted to each bot's own body instead of bending like a human"
+  ]
+ },
+ {
   "version": "0.3.59",
   "date": "Dec 6, 2026",
   "title": "Solid toy bots",
