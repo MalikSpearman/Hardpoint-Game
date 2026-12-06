@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.3.69",
+  "date": "Dec 6, 2026",
+  "title": "Charges ride the weapon",
+  "items": [
+   "Gun charges now sit on the barrel tip and look like the gun's ammo: energy ball, powder heat, flame, bolts, frost, goo, rocket lock-on, star or saw",
+   "Each charged shot has its own blast when it fires and its own effect where it lands",
+   "The gun stays raised while you hold a charge",
+   "Strike charges light up the whole melee weapon (or the fist) instead of the chest",
+   "Fixed: the charge light floated away from the gun on Bitbolt, Snapback, Airbrake, Wishbell and on swapped gun arms"
+  ]
+ },
+ {
   "version": "0.3.68",
   "date": "Dec 6, 2026",
   "title": "Sandbox toys, spring pads, dash-shoot",
