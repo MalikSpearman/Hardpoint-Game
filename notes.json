@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.58",
+  "date": "Dec 6, 2026",
+  "title": "New flat-look effects",
+  "items": [
+   "Every effect redrawn in a flat, hard-edged look: clean spiky hit bursts, thin needle sparks in two colours, crisp shockwave rings",
+   "Guns: new muzzle flashes, tracers with a bright head, and hit sparks on every gun",
+   "Explosions are a flat burst with a floor shape at the true blast size; no more white glare or black smoke clouds",
+   "Colour is the body of an effect now; white is only a spark"
+  ]
+ },
+ {
   "version": "0.3.57",
   "date": "Dec 5, 2026",
   "title": "PC performance fix",
