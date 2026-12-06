@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.74",
+  "date": "Dec 6, 2026",
+  "title": "Stock run for everyone",
+  "items": [
+   "Every toy bot (Skipjet, Skipjet 2, Tsukihime, Bitbolt, Snapback, Wishbell, Ichiberry) now runs with the original stock run",
+   "The edge shield shows at every height, jumps and launches included"
+  ]
+ },
+ {
   "version": "0.3.73",
   "date": "Dec 6, 2026",
   "title": "Snapback rebuilt",

@@ -610,6 +610,49 @@ html body #volbox input[type=range]::-moz-range-thumb { width:14px; height:28px;
 html body #volbox .vb { box-shadow:3px 3px 0 var(--ko-ink7) !important; height:36px !important; }
 @media (max-height:430px) { html body #pause h1 { font-size:40px !important; margin:0 0 4px !important; } html body #pause h2 { margin-bottom:6px !important; font-size:11px !important; } html body #volbox { padding:8px 16px; gap:5px; margin:2px auto 8px; } html body #volbox .vb { height:26px !important; } html body #pause .btn { font-size:18px !important; padding:8px 18px !important; } }
 html body #ptag { background:var(--ko-ink8) !important; border:0 !important; border-top:6px solid var(--pc) !important; clip-path:none !important; } html body #ptag .pk { color:var(--ko-mint) !important; } html body #ptag .pk i { border-radius:2px !important; border-color:var(--ko-mint) !important; }
+/* ── MENUS pass: settings, garage, pilots and results all on the same plates, chips and tabs as the rest of the kit */
+/* Chip: a small slanted control (opponent arrows, shuffle, arena, reset, difficulty) */
+html body .gmini, html body .garr, html body .diff { border-radius:0 !important; transform:skewX(var(--ko-skew)); background:var(--ko-ink8) !important; background-image:none !important; color:var(--ko-paper) !important; border:0 !important; outline:2px solid var(--ko-ink7); outline-offset:-2px; box-shadow:3px 3px 0 var(--ko-ink7) !important; font:900 italic 17px/1 'Barlow Condensed',sans-serif !important; letter-spacing:.05em !important; text-shadow:none !important; }
+html body .gmini:hover, html body .garr:hover, html body .diff:hover { background:var(--ko-ink7) !important; }
+html body .garr { color:var(--ko-mint) !important; }
+html body .diff { height:34px; padding:0 14px !important; margin:0 3px; }
+html body .diff.sel { background:var(--ko-yel) !important; color:var(--ko-ink) !important; outline-color:var(--ko-yel); box-shadow:3px 3px 0 #a88c00 !important; }
+html body #gdiffs { background:none !important; gap:4px; padding:6px 0 8px; justify-content:center; }
+html body #gfight { background:var(--ko-yel) !important; background-image:none !important; box-shadow:6px 6px 0 #a88c00 !important; color:var(--ko-ink) !important; border-radius:0 !important; }
+/* Pilot tile: slanted, hard edged; the chosen one gets a mint rule and a paper frame */
+html body .gpilot { border-radius:0 !important; background:var(--ko-ink7) !important; border-bottom:4px solid var(--ko-ink8) !important; box-shadow:none !important; }
+html body .gpilot span { background:var(--ko-ink) !important; font:900 italic 14px/1.2 'Barlow Condensed',sans-serif !important; letter-spacing:.04em !important; border-radius:0 !important; }
+html body .gpilot.sel { border-bottom-color:var(--ko-mint) !important; outline:3px solid var(--ko-paper); outline-offset:-3px; background:var(--ko-ink7) !important; }
+html body .gpilot.sel span { background:var(--ko-mint) !important; color:var(--ko-ink) !important; }
+/* Pilot card: an ink plate with a cut corner and a mint rule */
+html body #garage.g3 #gcoreinfo { border-radius:0 !important; background:var(--ko-ink8) !important; border:0 !important; border-left:5px solid var(--ko-mint) !important; clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%); backdrop-filter:none !important; }
+html body #gcoreinfo .gcport, html body #gcoreinfo .gcport img { border-radius:0 !important; }
+html body #gcoreinfo small, html body #gcoreinfo p b { color:var(--ko-mint) !important; }
+/* Settings: rows are flat plates with a left rule; the value sits between two square arrows */
+html body .srow { border-radius:0 !important; background:var(--ko-ink8) !important; border:0 !important; border-left:5px solid var(--ko-ink7) !important; clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%); }
+html body .srow:hover, html body .srow.padfocus, html body .srow:focus-visible { background:var(--ko-ink7) !important; border-left-color:var(--ko-mint) !important; }
+html body .srow em { color:var(--ko-yel) !important; }
+html body .sa { border-radius:0 !important; transform:skewX(var(--ko-skew)); background:var(--ko-ink7) !important; color:var(--ko-paper) !important; }
+html body .srow.padfocus .sa, html body .srow:hover .sa { background:var(--ko-ink) !important; color:var(--ko-mint) !important; }
+html body .sa:hover { background:var(--ko-mint) !important; color:var(--ko-ink) !important; }
+html body .st-desc { border-radius:0 !important; background:var(--ko-ink8) !important; border:0 !important; border-top:4px solid var(--ko-mint) !important; clip-path:polygon(0 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%); }
+html body .st-tab.on { border-bottom-color:var(--ko-mint) !important; }
+html body .st-gl, html body .g3gl, html body .mm-gl { border-radius:0 !important; }
+/* Results: a stamped headline over a score plate */
+html body #result #rtitle { font:900 italic min(15vw,120px)/.9 'Barlow Condensed',sans-serif !important; letter-spacing:.01em; transform:skewX(-6deg) rotate(-2deg); text-shadow:5px 5px 0 var(--ko-ink), 9px 9px 0 var(--ko-mag-d) !important; }
+html body #result #rtitle.win { color:var(--ko-yel) !important; }
+html body #result #rtitle.lose { color:var(--ko-paper) !important; text-shadow:5px 5px 0 var(--ko-ink), 9px 9px 0 var(--ko-red) !important; }
+html body #result #rsub { display:inline-block; margin:16px 0 20px !important; padding:5px 16px; background:var(--ko-ink) !important; color:var(--ko-mint) !important; font:800 15px/1 'Barlow Condensed',sans-serif !important; letter-spacing:.3em !important; transform:skewX(var(--ko-skew)); }
+html body #rstats { width:min(600px,92vw) !important; background:var(--ko-ink8); border-top:5px solid var(--ko-mint); padding:6px 22px 10px; margin-bottom:22px !important; clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%); }
+html body #rstats div { border-bottom:2px solid var(--ko-ink7) !important; padding:7px 0 !important; font:900 italic 26px/1 'Barlow Condensed',sans-serif !important; }
+html body #rstats div:last-child { border-bottom:0 !important; }
+html body #rstats span { font:800 13px/1 'Barlow Condensed',sans-serif !important; letter-spacing:.24em !important; color:var(--ko-dim) !important; font-style:normal !important; }
+html body #rstats .rhead { font-size:30px !important; border-bottom:3px solid var(--ko-ink) !important; }
+html body #rstats b:first-child { color:var(--ko-blue) !important; } html body #rstats b:last-child { color:var(--ko-red) !important; }
+html body #rquote { color:var(--ko-paper) !important; font:700 italic 20px/1.3 'Barlow Condensed',sans-serif !important; }
+html body #rparts u { color:var(--ko-yel) !important; font:800 14px/1 'Barlow Condensed',sans-serif !important; letter-spacing:.24em !important; }
+@media (max-height:520px) { html body #result { justify-content:flex-start !important; padding-top:10px !important; } html body #result #rtitle { font-size:min(9vw,46px) !important; text-shadow:3px 3px 0 var(--ko-ink), 5px 5px 0 var(--ko-mag-d) !important; } html body #rstats { padding:2px 18px 4px; margin-bottom:10px !important; border-top-width:4px; } html body #rstats div { font-size:17px !important; padding:2px 0 !important; border-bottom-width:1px !important; } html body #rstats .rhead { font-size:19px !important; } html body #rstats span { font-size:11px !important; } html body #result #rsub { margin:6px 0 8px !important; font-size:12px !important; padding:3px 12px; } html body #rquote { display:none; }
+  html body .gmini, html body .garr, html body .diff { font-size:13px !important; box-shadow:2px 2px 0 var(--ko-ink7) !important; } html body .diff { height:28px; padding:0 10px !important; } }
 </style>
 </body>
 </html>
