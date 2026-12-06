@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.59",
+  "date": "Dec 6, 2026",
+  "title": "Solid toy bots",
+  "items": [
+   "Skipjet, Bitbolt, Wishbell, Snapback, Tsukihime and Ichiberry are cut into solid plastic pieces: no more bending plastic or squashed faces",
+   "They run with the human pilots' run, fitted to each bot's own body; block-limbed bots run stiff-legged like toys with arms at their sides",
+   "New pre-publish check stops a release if a toy bot's skeleton or poses change"
+  ]
+ },
+ {
   "version": "0.3.58",
   "date": "Dec 6, 2026",
   "title": "New flat-look effects",
