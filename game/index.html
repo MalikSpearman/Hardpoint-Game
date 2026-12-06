@@ -468,5 +468,104 @@ body.ingarage #dmgn, body.ingarage #kfeed { display:none; }
 </style>
 
 <script type="module" src="./game.js"></script>
+<style id="kokit">
+/* ───────── KNOCKOFFS! UI Kit skin (tokens and rules from the UI Kit design system): flat colour, heavy slanted type, hard edges ───────── */
+:root { --ko-ink:#0d1017; --ko-ink8:#161b26; --ko-ink7:#232a3a; --ko-inkv:#1c1430; --ko-paper:#f7f7f2; --ko-dim:#9aa3b2; --ko-mint:#5cf0c4; --ko-mint-d:#1fae86; --ko-mag:#ff3fd0; --ko-mag-d:#b3178f; --ko-yel:#ffd400; --ko-vio:#7a3cff; --ko-red:#ff3a4a; --ko-blue:#49c6ff; --ko-green:#7dff5a; --ko-skew:-10deg; }
+/* Button: a slanted block with a hard offset edge in the deeper shade of its own colour */
+html body .btn { background:var(--ko-mint) !important; background-image:none !important; color:var(--ko-ink) !important; border-radius:0 !important; transform:skewX(var(--ko-skew)); box-shadow:5px 5px 0 var(--ko-mint-d) !important; text-shadow:none !important; }
+html body .btn:hover { translate:-1px -1px; box-shadow:6px 6px 0 var(--ko-mint-d) !important; }
+html body .btn:active { translate:4px 4px; transform:skewX(var(--ko-skew)); box-shadow:1px 1px 0 var(--ko-mint-d) !important; }
+html body .btn.alt { background:var(--ko-ink8) !important; color:var(--ko-paper) !important; box-shadow:5px 5px 0 var(--ko-ink7) !important; outline:2px solid var(--ko-ink7); outline-offset:-2px; }
+html body .btn:focus-visible { outline:3px solid var(--ko-paper); outline-offset:3px; }
+html body .ko-start { animation:none !important; }
+/* Mode menu rows and tabs */
+html body .mm-item { background:var(--ko-ink8) !important; box-shadow:none !important; color:var(--ko-paper) !important; clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%) !important; }
+html body .mm-item small { color:var(--ko-dim) !important; }
+html body .mm-item:hover { background:var(--ko-ink7) !important; }
+html body .mm-item.foc { background:var(--ko-mint) !important; color:var(--ko-ink) !important; }
+html body .mm-item.foc small { color:var(--ko-ink) !important; }
+html body .mm-mark { border-left-color:var(--ko-mag) !important; filter:none !important; }
+html body .mm-tab.on::after { background:var(--ko-mint) !important; box-shadow:none !important; height:5px; transform:skewX(var(--ko-skew)); }
+html body .mm-lbl { color:var(--ko-mint) !important; }
+/* HUD bars: you are yellow, the enemy is red; lost health shows paper for a moment, then ink */
+html body #hud .hp { transform:skewX(var(--ko-skew)); background:var(--ko-ink) !important; }
+html body #hp1 .fill { background:var(--ko-yel) !important; } html body #hp1 .ghost { background:var(--ko-paper) !important; } html body #hp1.low .fill { background:var(--ko-red) !important; }
+html body #hp2 .fill { background:var(--ko-red) !important; } html body #hp2 .ghost { background:var(--ko-paper) !important; }
+html body .stg { transform:skewX(var(--ko-skew)); background:var(--ko-ink) !important; } html body .stg i { background:var(--ko-blue) !important; } html body .stg.hot i { background:var(--ko-mag) !important; }
+html body .hpnum { font-style:italic; font-weight:900; -webkit-text-stroke:4px var(--ko-ink); paint-order:stroke fill; text-shadow:none !important; }
+html body #port1 { background:var(--ko-yel) !important; border:0 !important; transform:skewX(var(--ko-skew)); box-shadow:4px 4px 0 var(--ko-ink); }
+html body .wsq { transform:skewX(var(--ko-skew)); } html body #w1 { background:var(--ko-yel) !important; } html body #w2 { background:var(--ko-red) !important; }
+/* Damage numbers: tier by size and colour */
+html body #dmgn .dn { color:var(--ko-paper); -webkit-text-stroke:5px var(--ko-ink); }
+html body #dmgn .dn.big { color:var(--ko-yel); } html body #dmgn .dn.me { color:var(--ko-red); } html body #dmgn .dn.dot { color:var(--ko-mag); }
+/* Callout: the stamp */
+html body #callout { text-shadow:none !important; letter-spacing:.02em !important; }
+html body #callout span { display:inline-block; background:var(--ko-inkv); color:var(--ko-yel); padding:6px 20px; font:italic 900 38px/1 'Barlow Condensed',sans-serif; text-transform:uppercase; transform:skewX(var(--ko-skew)) rotate(-3deg); outline:4px solid var(--ko-yel); outline-offset:-8px; }
+/* Kill feed: slanted entries */
+html body #kfeed .kf { border-radius:0 !important; border-left:0 !important; background:var(--ko-ink8) !important; padding:6px 16px 6px 18px !important; clip-path:polygon(8px 0,100% 0,100% 100%,0 100%); color:var(--ko-dim) !important; text-transform:uppercase; }
+html body #kfeed .kf b { color:var(--c, var(--ko-paper)) !important; }
+/* Reward cards and overlays */
+html body .rcard { background:var(--ko-ink8) !important; background-image:none !important; border:2px solid var(--ko-ink7) !important; border-top:8px solid var(--bc) !important; }
+html body .rcard.on, html body .rcard:hover, html body .rcard.padfocus { border-color:var(--ko-mint) !important; border-top-color:var(--bc) !important; box-shadow:none !important; }
+html body .rcard p { color:var(--ko-paper) !important; } html body .rcard small, html body .rhint { color:var(--ko-dim) !important; }
+html body .rcard .price, html body .rfoot b { color:var(--ko-yel) !important; } html body .rph small { color:var(--ko-mint) !important; }
+html body #rpick { background:rgba(13,16,23,.9) !important; }
+html body .rcard { border-radius:0 !important; clip-path:polygon(0 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%) !important; }
+html body .rcard b, html body .rph h3 { font-family:'Barlow Condensed',sans-serif !important; font-style:italic !important; font-weight:900 !important; text-transform:uppercase; letter-spacing:.02em !important; }
+html body .rcard.on, html body .rcard:hover, html body .rcard.padfocus { border-width:4px !important; border-top-width:8px !important; padding:16px 16px 20px; }
+html body .rcard.rleave { clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%) !important; border:0 !important; background:var(--ko-ink7) !important; padding:10px 34px !important; }
+html body .rcard.sold::after { color:var(--ko-mag) !important; font:italic 900 40px 'Barlow Condensed',sans-serif; }
+@media (max-height:430px) { html body #rpick { gap:6px !important; } html body #rpick .rph h3 { font-size:22px !important; } html body #rpick .rph small { font-size:10px !important; } html body #rpick .rcard { min-height:132px !important; width:200px !important; padding:8px 12px 12px !important; } html body #rpick .rcard b { font-size:19px !important; } html body #rpick .rcard p { font-size:13px !important; margin-top:2px !important; } html body #rpick .rcard.rleave { min-height:0 !important; width:auto !important; padding:5px 26px !important; font-size:14px !important; } html body #rpick .rhint { display:none !important; } html body #rpick .rcards { gap:10px !important; } }
+html body .overlay { background:rgba(13,16,23,.93) !important; }
+html body .overlay h1 { text-shadow:6px 6px 0 var(--ko-inkv) !important; }
+html body .overlay h2 { color:var(--ko-mint) !important; }
+html body #announce { text-shadow:6px 6px 0 var(--ko-inkv) !important; font-style:italic; }
+/* Lock-on reticle: a thin crisp ring with four ticks, readable on any floor */
+html body #reticle { width:64px; height:64px; margin:-32px 0 0 -32px; border:3px solid var(--ko-paper); box-shadow:0 0 0 2px var(--ko-ink), inset 0 0 0 2px var(--ko-ink); opacity:1; }
+html body #reticle::before, html body #reticle::after { background:var(--ko-mag); box-shadow:0 0 0 1.5px var(--ko-ink); }
+html body #reticle::before { width:92px; height:4px; margin:-2px 0 0 -46px; -webkit-mask:linear-gradient(90deg,#000 0 16%,transparent 16% 84%,#000 84%); mask:linear-gradient(90deg,#000 0 16%,transparent 16% 84%,#000 84%); }
+html body #reticle::after { height:92px; width:4px; margin:-46px 0 0 -2px; -webkit-mask:linear-gradient(#000 0 16%,transparent 16% 84%,#000 84%); mask:linear-gradient(#000 0 16%,transparent 16% 84%,#000 84%); }
+html body #reticle.blocked { border-color:var(--ko-dim); } html body #reticle.blocked::before, html body #reticle.blocked::after { background:var(--ko-dim); }
+/* In-match HUD: flat ink panels, paper keys, mint for your meters, yellow for the ultimate, red for the enemy */
+html body .nhp, html body .pl, html body #nh-doll .pl, html body #nh-pad .pl { background:rgba(22,27,38,.84) !important; border:0 !important; box-shadow:none !important; }
+html body .nkc { background:var(--ko-paper) !important; color:var(--ko-ink) !important; border-radius:2px !important; box-shadow:2px 2px 0 var(--ko-ink) !important; }
+html body .lbl, html body .nhn span, html body .nhhp small, html body .tl em, html body #nh-ultt { color:var(--ko-dim) !important; }
+html body .tape { background:var(--ko-yel) !important; transform:skewX(var(--ko-skew)) !important; }
+html body #nh-port { background:var(--ko-ink7) !important; } html body #nh-port::before { box-shadow:none !important; height:6px !important; }
+html body .nhhp b { color:var(--ko-paper) !important; text-shadow:none !important; } html body #nh-doll.low .nhhp b { color:var(--ko-red) !important; text-shadow:none !important; }
+html body #nh-boost u { transform:skewX(var(--ko-skew)) !important; background:var(--ko-ink) !important; border:0 !important; }
+html body #nh-boost u i, html body #nh-boost u.full i { background:var(--ko-mint) !important; box-shadow:none !important; } html body #nh-boost.low u i { background:var(--ko-red) !important; }
+html body #nh-boost.heat u i { background:repeating-linear-gradient(-45deg,var(--ko-mag) 0 4px,var(--ko-mag-d) 4px 8px) !important; }
+html body #nh-od { transform:skewX(var(--ko-skew)) !important; background:var(--ko-ink) !important; } html body #nh-od i { background:var(--ko-yel) !important; } html body #nh-odp { color:var(--ko-yel) !important; }
+html body #nh-doll.half #nh-ultt, html body #nh-doll.ready #nh-ultt { color:var(--ko-yel) !important; }
+html body #nh-stg i, html body #nh-lock .lst i { background:var(--ko-blue) !important; } html body #nh-stg.hot i, html body #nh-lock .lst.hot i { background:var(--ko-mag) !important; box-shadow:none !important; }
+html body .nb .cdf { background:rgba(13,16,23,.82) !important; border-top:2px solid var(--ko-mint) !important; }
+html body .nb.sm .ic { color:var(--ko-paper) !important; } html body .nb.sm .dots i { background:var(--ko-mint) !important; transform:skewX(var(--ko-skew)) !important; } html body .nb.sm .dots i.off { background:var(--ko-ink7) !important; }
+html body .nb.big .sub { color:var(--ko-mint) !important; } html body .nb.big .bar { transform:skewX(var(--ko-skew)) !important; background:var(--ko-ink) !important; } html body .nb.big .bar i { background:var(--ko-mint) !important; } html body #nb-melee .bar i { background:var(--ko-yel) !important; box-shadow:none !important; }
+html body .nb.wait .ic, html body .nb.wait .nm { color:var(--ko-dim) !important; } html body #nb-counter.ready { box-shadow:inset 0 0 0 3px var(--ko-mint) !important; }
+html body #nb-ult .hin { background:var(--ko-ink8) !important; } html body #nb-ult .hin small { color:var(--ko-dim) !important; } html body #nb-ult .k { background:var(--ko-yel) !important; box-shadow:2px 2px 0 var(--ko-ink) !important; } html body #nb-ult.ready .hin b { color:var(--ko-paper) !important; }
+html body #nh-top .sp.b { background:var(--ko-blue) !important; color:var(--ko-ink) !important; } html body #nh-top .sp.r { background:var(--ko-red) !important; }
+html body #nh-top .tmr.hot b { color:var(--ko-red) !important; } html body #nh-top .dia.b { background:var(--ko-blue) !important; border-color:var(--ko-blue) !important; } html body #nh-top .dia.r { background:var(--ko-red) !important; border-color:var(--ko-red) !important; }
+html body #nh-top.run { background:rgba(22,27,38,.9) !important; } html body #nh-top .scrap b { color:var(--ko-yel) !important; }
+html body .tl .tlb, html body .etag .eb, html body #nh-mate .mb { transform:skewX(var(--ko-skew)) !important; background:var(--ko-ink) !important; border:0 !important; } html body .tl .tlb i, html body .etag .eb i { background:var(--ko-red) !important; }
+html body .tl u { background:var(--ko-red) !important; } html body .tl.lock { box-shadow:inset 4px 0 0 var(--ko-mag) !important; } html body .tl.aim u { background:var(--ko-yel) !important; }
+html body #nh-mate .mb i { background:var(--ko-mint) !important; } html body #nh-mate em { color:var(--ko-mint) !important; }
+html body.nh #kfeed .kf { background:var(--ko-ink8) !important; }
+html body #nh-boss .bar { background:var(--ko-ink) !important; transform:skewX(var(--ko-skew)); } html body #nh-boss .bar i { background:var(--ko-red) !important; } html body #nh-boss .stun i { background:var(--ko-yel) !important; box-shadow:none !important; } html body #nh-boss small { color:var(--ko-mag) !important; }
+html body .dtag { background:var(--ko-ink8) !important; border-width:0 0 6px !important; } html body .dtag.near { box-shadow:0 0 0 3px var(--ko-paper) !important; }
+/* Lock-on: paper corners with an ink edge and four magenta ticks pointing in. Same parts as the aim mark on the floor. */
+html body #nh-lock .cr { width:18px; height:18px; border-width:4px; border-color:var(--ko-paper) !important; filter:drop-shadow(1.5px 0 0 var(--ko-ink)) drop-shadow(-1.5px 0 0 var(--ko-ink)) drop-shadow(0 1.5px 0 var(--ko-ink)) drop-shadow(0 -1.5px 0 var(--ko-ink)) !important; }
+html body #nh-lock .cr::after { content:''; position:absolute; width:15px; height:7px; background:var(--ko-mag); clip-path:polygon(0 50%,24% 0,100% 50%,24% 100%); }
+html body #nh-lock .cr.a::after { left:5px; top:9px; transform:rotate(45deg); } html body #nh-lock .cr.b::after { right:5px; top:9px; transform:rotate(135deg); }
+html body #nh-lock .cr.c::after { left:5px; bottom:9px; transform:rotate(-45deg); } html body #nh-lock .cr.d::after { right:5px; bottom:9px; transform:rotate(-135deg); }
+html body #nh-lock { container-type:size; } @container (max-width:46px) { html body #nh-lock .cr::after { display:none; } }
+html body #nh-lock.blocked .cr { border-color:var(--ko-dim) !important; } html body #nh-lock.blocked .cr::after { background:var(--ko-dim); }
+html body #nh-lock.aim .cr { border-color:var(--ko-yel) !important; } html body #nh-lock.aim .cr::after { background:var(--ko-yel); }
+html body #nh-lock.mr::before { border-color:var(--ko-mag) !important; } html body #nh-lock.mr::after { background:var(--ko-mag) !important; color:var(--ko-ink) !important; font:italic 900 14px/1 'Barlow Condensed',sans-serif !important; transform:translateX(-50%) skewX(var(--ko-skew)) !important; }
+html body #nh-lock .ln b { -webkit-text-stroke:3px var(--ko-ink); paint-order:stroke fill; text-shadow:none !important; } html body #nh-lock .ln b small { color:var(--ko-mag) !important; -webkit-text-stroke:0; }
+html body #nh-lock .lhp { transform:skewX(var(--ko-skew)) !important; background:var(--ko-ink) !important; border:0 !important; outline:2px solid var(--ko-ink); height:9px !important; } html body #nh-lock .lhp .tr { background:var(--ko-paper) !important; } html body #nh-lock .lhp .fl { background:var(--ko-red) !important; }
+html body #nh-lock .lst { transform:skewX(var(--ko-skew)) !important; }
+html body #ptag { background:var(--ko-ink8) !important; border:0 !important; border-top:6px solid var(--pc) !important; clip-path:none !important; } html body #ptag .pk { color:var(--ko-mint) !important; } html body #ptag .pk i { border-radius:2px !important; border-color:var(--ko-mint) !important; }
+</style>
 </body>
 </html>

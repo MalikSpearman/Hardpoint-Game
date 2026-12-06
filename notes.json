@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.3.61",
+  "date": "Dec 6, 2026",
+  "title": "New-look UI, charge shots back",
+  "items": [
+   "Menus, HUD, pop-ups and reward cards use the new KNOCKOFFS! UI style",
+   "Lock-on and aim markers redrawn to match",
+   "Ultimates, fire and smoke now use the flat effect style",
+   "Hold the gun button to charge any gun again",
+   "Shielded enemies like Bulwark no longer shrug off gunfire: shots chip through, the shield breaks, charged shots pierce"
+  ]
+ },
+ {
   "version": "0.3.60",
   "date": "Dec 6, 2026",
   "title": "Toy bot moves",
