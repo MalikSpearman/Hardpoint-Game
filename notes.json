@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.62",
+  "date": "Dec 6, 2026",
+  "title": "Swappable limbs, Medabots style",
+  "items": [
+   "Picking a Right Arm, Left Arm or Legs part now swaps the whole limb at the shoulder or waist; a toy bot's weapon arm brings its weapon with it",
+   "Toy bots' legs parts bring the whole lower body",
+   "The separate limb picker is gone: one choice per slot"
+  ]
+ },
+ {
   "version": "0.3.61",
   "date": "Dec 6, 2026",
   "title": "New-look UI, charge shots back",
