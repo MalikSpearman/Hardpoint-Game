@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.3.57",
+  "date": "Dec 5, 2026",
+  "title": "PC performance fix",
+  "items": [
+   "Anti-aliasing now really applies to the 3D scene only: 1 full-screen resolve a frame instead of 6, and no slow depth resolve on Windows"
+  ]
+ },
+ {
   "version": "0.3.56",
   "date": "Dec 5, 2026",
   "title": "PC performance + GPU check",
