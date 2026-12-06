@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.66",
+  "date": "Dec 6, 2026",
+  "title": "Toy bots stand 1.8 tall",
+  "items": [
+   "Every toy bot is now scaled to 1.8 from the floor to the top of the helmet dome (antennae and crests don't count), so Skipjet, Tsukihime, Ichiberry and Snapback stand level with AIRBRAKE",
+   "Brings in the Sandbox backyard, boost stream and one-run updates"
+  ]
+ },
+ {
   "version": "0.3.65",
   "date": "Dec 6, 2026",
   "title": "Sandbox: Unreal backyard",
