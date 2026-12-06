@@ -1,5 +1,19 @@
 [
  {
+  "version": "0.3.71",
+  "date": "Dec 6, 2026",
+  "title": "Edge shield, head tracking, passive special",
+  "items": [
+   "Special fills 1% a second on its own",
+   "Other people's fights no longer shake, freeze or flash your screen",
+   "Grand Guillotine landing rebuilt: gold and fire, a fire pillar, flames and embers",
+   "Breakfast Table: fight right up to the table's edge",
+   "A hex shield shows the edge of the ring wherever a fighter gets close, and ripples when someone is knocked into it",
+   "Heads look at the opponent you're locked onto; heads and gun arms stay within a natural range and the body turns past it",
+   "Airbrake runs with the stock frame's jog and sprint"
+  ]
+ },
+ {
   "version": "0.3.70",
   "date": "Dec 6, 2026",
   "title": "Quick recovery, Rogue loadout",
