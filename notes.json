@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.72",
+  "date": "Dec 6, 2026",
+  "title": "Party Bowl",
+  "items": [
+   "New arena: PARTY BOWL, a bright toy stadium with a rendered backdrop",
+   "A 2D anime crowd that bobs, cheers and does the wave",
+   "Inflatable robot centrepiece and stadium props"
+  ]
+ },
+ {
   "version": "0.3.71",
   "date": "Dec 6, 2026",
   "title": "Edge shield, head tracking, passive special",
