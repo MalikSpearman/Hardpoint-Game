@@ -1,5 +1,19 @@
 [
  {
+  "version": "0.3.55",
+  "date": "Dec 5, 2026",
+  "title": "Fairer Rogue, phone menu",
+  "items": [
+   "Rogue duels are fair now: the duelist really fights with your empty slots instead of a full kit, and starts at your health %",
+   "Losing a duel costs one part and leaves you at 25% health instead of ending the run; you never face the same duelist twice",
+   "No more endless free repair bays in bare-frame Rogue",
+   "Mini-bosses wait until you have 3 parts and have 30% less health; fights are softer while you're under-geared",
+   "Balance: more health for Kabuto, Momo, Skipjet, Sarge and Wolfram; Titan slightly less",
+   "Team Brawl bots are always real pilots, never toy grunts",
+   "Fold cover screen: the mode menu fits and scrolls, touch screens hide keyboard hints, the selection arrow lines up"
+  ]
+ },
+ {
   "version": "0.3.54",
   "date": "Dec 5, 2026",
   "title": "Toy stances, boost run, lighter shot stun",
