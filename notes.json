@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.85",
+  "date": "Dec 6, 2026",
+  "title": "Skipjet rebuilt + AIRBRAKE Sky Bomber",
+  "items": [
+   "Skipjet: bulkier rebuild with real hands, spring punch barrage and a cloth scarf that blows in the wind",
+   "AIRBRAKE: new ult SKY BOMBER: ride a giant plane, bomb the arena, lock on and press ult for a plane-barrage finisher",
+   "AIRBRAKE: new L3 Flight Mode: 3.5s of free flight with 25% faster fire, ends in a dive bomb",
+   "AIRBRAKE: charged plane shot is now one cohesive comet; charge-up gathers energy at the gun tip"
+  ]
+ },
+ {
   "version": "0.3.84",
   "date": "Dec 6, 2026",
   "title": "Dash-shot fixes",
