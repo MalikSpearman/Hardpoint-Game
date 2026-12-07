@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.3.83",
+  "date": "Dec 6, 2026",
+  "title": "New toy-bot moves",
+  "items": [
+   "Branching strings: hold forward, side or back as hit 2 lands (hit 2 or 3 on the quick bots) for a different finisher.",
+   "Charge any hit: hold Strike as a hit lands and the next one comes out as that bot's own charged move.",
+   "Tsukihime, Bitbolt and Airbrake now have four-hit strings.",
+   "New strike animations for all seven toy bots; Skipjet's new branches are all glove punches.",
+   "The move list shows every new branch and charged hit."
+  ]
+ },
+ {
   "version": "0.3.82",
   "date": "Dec 6, 2026",
   "title": "Quieter edge shield",
