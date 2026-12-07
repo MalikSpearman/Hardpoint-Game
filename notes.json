@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.84",
+  "date": "Dec 6, 2026",
+  "title": "Dash-shot fixes",
+  "items": [
+   "Fixed endless free dash-cancel shots when boost is low",
+   "A quick gun press after a charged dash-cancel now always fires the linked charged shot"
+  ]
+ },
+ {
   "version": "0.3.83",
   "date": "Dec 6, 2026",
   "title": "New toy-bot moves",
