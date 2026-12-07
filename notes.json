@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.3.79",
+  "date": "Dec 6, 2026",
+  "title": "Skipjet v4 + AIRBRAKE fixes",
+  "items": [
+   "SKIPJET rebuilt: longer arms, a real right hand with five rigged fingers, the coil spring on his boxing glove really stretches, and his star blasts come from the star hole on his wrist",
+   "SKIPJET's new Wind-Up Pack (default back part): a chunky wind-up key that spins and whirls when he boosts; Jet Fins still available",
+   "Gatling Coil barrage: every jab flies out on the stretching spring with corkscrew wind and force rings; BOING! reaches the target on the spring with a sonic boom",
+   "New SKIPJET portrait",
+   "AIRBRAKE: no extra gun on his arm, the talon claw shows, and his Paper-Plane Launcher now fires energy planes (quick twin taps, slow heavy-tracking charged SKY HUNTER)"
+  ]
+ },
+ {
   "version": "0.3.78",
   "date": "Dec 6, 2026",
   "title": "Tidal Hurricane",
