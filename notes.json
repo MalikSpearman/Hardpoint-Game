@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.95",
+  "date": "Dec 7, 2026",
+  "title": "Blades cut",
+  "items": [
+   "Sabers, katanas, swords, knives and claws now land with a cut: a slash line along the swing instead of the blunt star.",
+   "Blade swings leave a trail traced from the real blade, root to tip."
+  ]
+ },
+ {
   "version": "0.3.94",
   "date": "Dec 7, 2026",
   "title": "Toy bots keep their heads on straight",
