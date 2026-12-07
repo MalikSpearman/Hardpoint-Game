@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.75",
+  "date": "Dec 6, 2026",
+  "title": "Faster model updates",
+  "items": [
+   "Models now download one file per model, so an update only fetches the models that changed",
+   "The model files are about 13 MB smaller in total"
+  ]
+ },
+ {
   "version": "0.3.74",
   "date": "Dec 6, 2026",
   "title": "Stock run for everyone",
