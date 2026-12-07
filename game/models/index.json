@@ -106,7 +106,8 @@
   "sj_pack": "parts/sj_pack.glb",
   "y_pack": "parts/y_pack.glb",
   "y_yoyoP": "parts/y_yoyoP.glb",
-  "y_yoyoG": "parts/y_yoyoG.glb"
+  "y_yoyoG": "parts/y_yoyoG.glb",
+  "t_kunai": "parts/t_kunai.glb"
  },
  "aurelia": "aurelia.glb",
  "momo": "momo.glb",
