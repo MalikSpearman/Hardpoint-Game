@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.94",
+  "date": "Dec 7, 2026",
+  "title": "Toy bots keep their heads on straight",
+  "items": [
+   "Toy bots no longer turn their heads around during attacks: mirrored strikes are now mirrored across the whole body, so heads, chests and legs follow the swing (all toy bots except Ichiberry).",
+   "Wishbell's chest no longer twists round in her Dynamic Hand strikes; weapon-pack strikes keep each toy bot's own spine and head posture."
+  ]
+ },
+ {
   "version": "0.3.93",
   "date": "Dec 7, 2026",
   "title": "Online co-op Rogue fixed",
