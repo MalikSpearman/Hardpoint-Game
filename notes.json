@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.82",
+  "date": "Dec 6, 2026",
+  "title": "Quieter edge shield",
+  "items": [
+   "The arena edge shield is now a small, light blue grid on the wall only",
+   "It shows only when a fighter is right at the wall, and is the same blue for everyone"
+  ]
+ },
+ {
   "version": "0.3.81",
   "date": "Dec 6, 2026",
   "title": "Snapback patched up",
