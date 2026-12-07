@@ -1,5 +1,21 @@
 [
  {
+  "version": "0.3.103",
+  "date": "Dec 7, 2026",
+  "title": "Every toy bot gets its own bomb and pod",
+  "items": [
+   "Skipjet: Wind-Up Bomb (hold to crank) + RC Stunt Racer",
+   "Bitbolt: Pixel Scatter + Firewall (blocks enemy shots only)",
+   "Wishbell: Echo Chime + Guardian Fairy",
+   "Snapback: Riptide + Jellyfish Drifter",
+   "Tsukihime: Sakura Burst + Crane Messenger",
+   "Airbrake: Dive Bomb + Parachute Mine",
+   "Yo-Yo Yumi: Bubble Gum Trap + Cradle Spinner",
+   "Starspin: Exploding Tag (press again to set it off) + Kunai Trap Line",
+   "New 3D effects for all of them"
+  ]
+ },
+ {
   "version": "0.3.102",
   "date": "Dec 7, 2026",
   "title": "STARSPIN's new armour",
