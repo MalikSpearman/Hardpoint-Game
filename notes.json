@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.86",
+  "date": "Dec 6, 2026",
+  "title": "Three new fighters",
+  "items": [
+   "KAGE the shinobi: five-hit knife strings, thrown kunai, and Warp Kunai on L3 (tap to mark an enemy and teleport to them, or hold and aim with the right stick to plant it in a wall; it lasts 10 seconds)",
+   "KAGE's ultimate, Shadow Star: three shadow clones throw giant shuriken at your target; when one lands, press Ultimate again for the Demon Wind Star finisher",
+   "TWINFANG, a five-hit dual-blade rushdown fighter, and GRANDSLAM, a slow armoured greatsword bruiser",
+   "All three are early blockout bodies with working names; final art comes later"
+  ]
+ },
+ {
   "version": "0.3.85",
   "date": "Dec 6, 2026",
   "title": "Skipjet rebuilt + AIRBRAKE Sky Bomber",
