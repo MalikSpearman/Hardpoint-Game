@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.93",
+  "date": "Dec 7, 2026",
+  "title": "Online co-op Rogue fixed",
+  "items": [
+   "Online co-op Rogue now stays in step: the host's robot no longer slips out of the host's control after room one.",
+   "Every pilot starts on a bare frame and picks their own parts and boons; signature crates give each pilot one of their own parts.",
+   "Gates open only when every living pilot stands in the same one. Anyone can grab loot.",
+   "Duel rooms in co-op are team duels: 2v2 with two players."
+  ]
+ },
+ {
   "version": "0.3.92",
   "date": "Dec 7, 2026",
   "title": "New splash, new battle music, Tsukihime's katana movement",

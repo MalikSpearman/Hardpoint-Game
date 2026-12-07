@@ -563,6 +563,9 @@ html body #nh-mate .mb i { background:var(--ko-mint) !important; } html body #nh
 html body.nh #kfeed .kf { background:var(--ko-ink8) !important; }
 html body #nh-boss .bar { background:var(--ko-ink) !important; transform:skewX(var(--ko-skew)); } html body #nh-boss .bar i { background:var(--ko-red) !important; } html body #nh-boss .stun i { background:var(--ko-yel) !important; box-shadow:none !important; } html body #nh-boss small { color:var(--ko-mag) !important; }
 html body .dtag { background:var(--ko-ink8) !important; border-width:0 0 6px !important; } html body .dtag.near { box-shadow:0 0 0 3px var(--ko-paper) !important; }
+.dtag .dco { display:none; font-style:normal; font-weight:800; font-size:11px; letter-spacing:.08em; color:#14141f; background:#ffd23a; padding:2px 8px; margin-top:5px; max-width:220px; }
+.dtag.wait .dco { display:block; }
+#rpick.done .rcards, #rpick.done .rleave { opacity:.35; pointer-events:none; }
 /* Lock-on: paper corners with an ink edge and four magenta ticks pointing in. Same parts as the aim mark on the floor. */
 html body #nh-lock .cr { width:18px; height:18px; border-width:4px; border-color:var(--ko-paper) !important; filter:drop-shadow(1.5px 0 0 var(--ko-ink)) drop-shadow(-1.5px 0 0 var(--ko-ink)) drop-shadow(0 1.5px 0 var(--ko-ink)) drop-shadow(0 -1.5px 0 var(--ko-ink)) !important; }
 html body #nh-lock .cr::after { content:''; position:absolute; width:15px; height:7px; background:var(--ko-mag); clip-path:polygon(0 50%,24% 0,100% 50%,24% 100%); }
