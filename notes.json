@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.90",
+  "date": "Dec 6, 2026",
+  "title": "KAGE moveset v2",
+  "items": [
+   "KAGE's string now mixes knife cuts and kicks: cut, low kick, heavy slash, high kick, and a Rising Heel launcher in place of his weaker hits",
+   "New charged hits: Falling Heel (hold Strike from the first hit) and Point-Blank Kunai",
+   "R2 is now a real kunai throw: the throw animation plays on his upper body, so he can throw while running, jumping or dashing; the Warp Kunai uses it too",
+   "He holds a kunai in his right hand as well"
+  ]
+ },
+ {
   "version": "0.3.89",
   "date": "Dec 6, 2026",
   "title": "Yo-Yo Yumi",
