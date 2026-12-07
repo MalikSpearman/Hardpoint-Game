@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.3.98",
+  "date": "Dec 7, 2026",
+  "title": "Starspin's flip kick",
+  "items": [
+   "Back + K with Starspin (Kage) is now a backflip-kick launcher on the ground and in the air, replacing the shared sword spin"
+  ]
+ },
+ {
   "version": "0.3.97",
   "date": "Dec 7, 2026",
   "title": "STARSPIN replaces Kage",
