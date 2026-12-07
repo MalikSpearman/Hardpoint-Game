@@ -102,7 +102,10 @@
   "s_scallop": "parts/s_scallop.glb",
   "ab_pack": "parts/ab_pack.glb",
   "t_inro": "parts/t_inro.glb",
-  "sj_pack": "parts/sj_pack.glb"
+  "sj_pack": "parts/sj_pack.glb",
+  "y_pack": "parts/y_pack.glb",
+  "y_yoyoP": "parts/y_yoyoP.glb",
+  "y_yoyoG": "parts/y_yoyoG.glb"
  },
  "aurelia": "aurelia.glb",
  "momo": "momo.glb",
@@ -153,5 +156,6 @@
   "truck": "sandprops/truck.glb",
   "watercan": "sandprops/watercan.glb"
  },
- "wstrings_toy": "wstrings_toy.glb"
+ "wstrings_toy": "wstrings_toy.glb",
+ "yumi": "yumi.glb"
 }

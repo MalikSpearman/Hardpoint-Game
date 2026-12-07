@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.89",
+  "date": "Dec 6, 2026",
+  "title": "Yo-Yo Yumi",
+  "items": [
+   "New fighter: YO-YO YUMI, a Spin Street yo-yo trickster on the Tsukihime frame",
+   "Gun: her pink yo-yo flies out on its string and reels back, hitting going out and coming home; hold for DOUBLE LOOP (both yo-yos, knockdown)",
+   "Around the World: both yo-yos circle her for 3 s, hitting anyone close and knocking shots away",
+   "Ultimate MEGA YO-YO SLAM: yo-yo flurry, giant-yo-yo cut-in, aim the ring, slam"
+  ]
+ },
+ {
   "version": "0.3.88",
   "date": "Dec 6, 2026",
   "title": "No more black effects",
