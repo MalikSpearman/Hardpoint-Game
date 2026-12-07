@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.92",
+  "date": "Dec 7, 2026",
+  "title": "New splash, new battle music, Tsukihime's katana movement",
+  "items": [
+   "New title screen art starring Skipjet, Tsukihime, Airbrake, Bitbolt, Snapback and Wishbell",
+   "New battle music: four upbeat tracks replace the old synthwave battle playlist",
+   "Tsukihime moves like a swordswoman: katana idle, four-way run, jump and dash, and she keeps her eyes on her target while running nearby"
+  ]
+ },
+ {
   "version": "0.3.91",
   "date": "Dec 6, 2026",
   "title": "Tsukihime holds her katana",
