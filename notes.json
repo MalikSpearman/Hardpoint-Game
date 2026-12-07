@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.77",
+  "date": "Dec 6, 2026",
+  "title": "Launcher V2, Charge Link fix, readable edge shield",
+  "items": [
+   "Paper-Plane Launcher V2: today's launcher kept as its own gun in a crimson colourway",
+   "Fixed: Charge Link could be mashed into endless charged shots. Each link now costs double boost, a full charge allows at most 2 links, with a short gap between them",
+   "The edge shield now shows on the floor along the edge too, so it reads from the fight camera"
+  ]
+ },
+ {
   "version": "0.3.76",
   "date": "Dec 6, 2026",
   "title": "Party Bowl inflatables",
