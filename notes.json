@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.88",
+  "date": "Dec 6, 2026",
+  "title": "No more black effects",
+  "items": [
+   "Heavy hits no longer flash the screen black: the impact frame is a bright pop",
+   "Heavy-hit bursts, floor cracks, target marks and scorch marks use the move's colour, with black only as a thin outline"
+  ]
+ },
+ {
   "version": "0.3.87",
   "date": "Dec 6, 2026",
   "title": "Tsukihime rebuilt",
