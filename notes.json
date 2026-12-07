@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.100",
+  "date": "Dec 7, 2026",
+  "title": "Combos hold, if you pay for them",
+  "items": [
+   "Combo lock: a string's hits always connect, and a jump chase, combo boost, step cancel or air dash at the enemy keeps them from recovering. Stop chasing and they can Boost out",
+   "Ultimates with a second part (Shadow Star, Sky Bomber) show a press-again prompt with a timer",
+   "Starspin: side + K is a low sweep into a spinning sweep, and his boost run is a faster, upright run"
+  ]
+ },
+ {
   "version": "0.3.99",
   "date": "Dec 7, 2026",
   "title": "Starspin's flip kick gets air",
