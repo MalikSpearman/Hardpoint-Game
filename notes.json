@@ -1,5 +1,18 @@
 [
  {
+  "version": "0.3.80",
+  "date": "Dec 6, 2026",
+  "title": "Balance pass",
+  "items": [
+   "Hoop Glider rings now curve in and actually land (they used to fly past).",
+   "Javelin Pod toned down: weaker homing, slower reload.",
+   "Buffed: Arc Caster, Tesla Grenade, Bubble Blaster, Slime Cannon, Quake Gun.",
+   "Dash-shoot chain: each cancel in a row costs 5 more boost (25, 30, 35...).",
+   "CPU pilots now fire charged shots, most of all the ones built around them, and fight closer with short guns.",
+   "Medica set regen now counts (cap 3 a second). Wolfram is no longer over his weight limit."
+  ]
+ },
+ {
   "version": "0.3.79",
   "date": "Dec 6, 2026",
   "title": "Skipjet v4 + AIRBRAKE fixes",
