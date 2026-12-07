@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.96",
+  "date": "Dec 7, 2026",
+  "title": "Kage's substitution and a bigger Shadow Star",
+  "items": [
+   "Warp Kunai now leaves a substitution log: enemies stay locked on to it for a moment before they find Kage again",
+   "Shadow Star finisher rebuilt: new curved-blade shuriken, a much bigger final star raised overhead on one arm, then thrown to grind on the enemy"
+  ]
+ },
+ {
   "version": "0.3.95",
   "date": "Dec 7, 2026",
   "title": "Blades cut",
