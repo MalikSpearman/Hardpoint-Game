@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.116",
+  "date": "Dec 8, 2026",
+  "title": "Online fix: matches stay in sync",
+  "items": [
+   "Online: fixed the drift between the two players' games that broke animations, hid attacks and gave the wrong result on the receiving side",
+   "Online: Valor's bolts, thrown kunai, yoyos and several ultimates now fire from the same spot on both machines",
+   "Online: Starspin's exploding tag and trap line, part pickups and meter bonuses now play out the same for both players",
+   "Online: effects are cleared when a match ends"
+  ]
+ },
+ {
   "version": "0.3.115",
   "date": "Dec 7, 2026",
   "title": "Event Horizon reborn, Valor's crossbow, and a PC effects fix",
