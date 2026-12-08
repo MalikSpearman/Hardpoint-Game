@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.3.121",
+  "date": "Dec 8, 2026",
+  "title": "Volcano camera fix",
+  "items": [
+   "Volcano Diorama: the camera no longer gets stuck behind the poster board, soda box or vinegar jug"
+  ]
+ },
+ {
   "version": "0.3.120",
   "date": "Dec 8, 2026",
   "title": "Volcano Diorama, giant pinball, map sounds",
