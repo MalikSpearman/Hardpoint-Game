@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.115",
+  "date": "Dec 7, 2026",
+  "title": "Event Horizon reborn, Valor's crossbow, and a PC effects fix",
+  "items": [
+   "ONYX and AOI: EVENT HORIZON is now a real 3D black hole. It opens above the target, bends the screen as it drags everyone in, then lets go as a void burst",
+   "VALOR: relaxed sword stance, one-handed crossbow that fires real bolts with crossbow sounds, and a charged shot that looses three bolts in a row",
+   "VALOR: HEAVEN'S VERDICT can be held for 4 seconds before it falls on its own; no more jet flames on his cape; his body is shaded and its see-through gaps are filled",
+   "PC fix: effects no longer turn black at Ultra graphics (sword slashes, arcs and Tidal Hurricane were the worst hit)"
+  ]
+ },
+ {
   "version": "0.3.114",
   "date": "Dec 7, 2026",
   "title": "RAINCHECK's full kit",
