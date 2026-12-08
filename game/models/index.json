@@ -113,7 +113,12 @@
   "wb_shield": "parts/wb_shield.glb",
   "v_sword": "parts/v_sword.glb",
   "v_xbow": "parts/v_xbow.glb",
-  "v_cape": "parts/v_cape.glb"
+  "v_cape": "parts/v_cape.glb",
+  "rc_umbrella": "parts/rc_umbrella.glb",
+  "rc_umbrella_open": "parts/rc_umbrella_open.glb",
+  "rc_gun": "parts/rc_gun.glb",
+  "rc_pack": "parts/rc_pack.glb",
+  "rc_pod": "parts/rc_pod.glb"
  },
  "aurelia": "aurelia.glb",
  "momo": "momo.glb",
@@ -168,5 +173,6 @@
  "wstrings_toy": "wstrings_toy.glb",
  "yumi": "yumi.glb",
  "aoi": "aoi.glb",
- "valor": "valor.glb"
+ "valor": "valor.glb",
+ "raincheck": "raincheck.glb"
 }

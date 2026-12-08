@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.111",
+  "date": "Dec 7, 2026",
+  "title": "RAINCHECK joins as a test fighter",
+  "items": [
+   "RAINCHECK: a new rain-day toy bot in a yellow rain hat and boots, with her rolled umbrella as a sword, a toy water blaster, a rain-barrel jet pack and a thundercloud pod",
+   "She is a test build: her Soaked status, Umbrella Shield and Thunderclap ultimate are still to come",
+   "Held weapons are now checked on every fighter so nobody grips a weapon by the wrong end"
+  ]
+ },
+ {
   "version": "0.3.110",
   "date": "Dec 7, 2026",
   "title": "AOI polish",
