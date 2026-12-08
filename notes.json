@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.3.109",
+  "date": "Dec 7, 2026",
+  "title": "Fix for v0.3.108",
+  "items": [
+   "/tmp/notes109.md"
+  ]
+ },
+ {
   "version": "0.3.108",
   "date": "Dec 7, 2026",
   "title": "Starspin's portrait and a new dash cancel sound",
