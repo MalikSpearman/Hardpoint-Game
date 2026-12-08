@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.122",
+  "date": "Dec 8, 2026",
+  "title": "Bitbolt's real fist and pile-on protection",
+  "items": [
+   "BITBOLT has a new left hand that closes into a real fist.",
+   "Pile-on protection: while one fighter has you stunned in a combo, everyone else does 75% less damage to you, so 2-on-1s and double Rogue enemies can't delete you instantly.",
+   "SKIPJET uses the standard run and has his own hands and shoulders back; shot cancels are capped at 2 in a row unless you carry two guns; the garage has a DEFAULT PARTS button."
+  ]
+ },
+ {
   "version": "0.3.121",
   "date": "Dec 8, 2026",
   "title": "Volcano camera fix",
