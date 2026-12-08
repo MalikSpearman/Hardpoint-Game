@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.124",
+  "date": "Dec 8, 2026",
+  "title": "Element auras and dressed-up maps",
+  "items": [
+   "Every character now powers up in their own element when an ultimate starts: fire, water, lightning, ice, wind, shadow, poison, nature, light, earth, digital or star",
+   "The aura keeps the fighter visible in the middle and runs as smooth as your display",
+   "Eight of the new maps have proper set dressing: a full bedroom round the Toy Box, a hobby desk, a display cabinet, a school rooftop, a sweet shop, a construction yard, a treehouse and a science fair",
+   "Online screen: switches for the host-run test mode and direct links"
+  ]
+ },
+ {
   "version": "0.3.123",
   "date": "Dec 8, 2026",
   "title": "Momo fix and a stun-only rush",
