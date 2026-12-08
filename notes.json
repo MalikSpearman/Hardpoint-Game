@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.123",
+  "date": "Dec 8, 2026",
+  "title": "Momo fix and a stun-only rush",
+  "items": [
+   "MOMO's chest and shoulders no longer tear when she moves: her whole model now bends smoothly",
+   "Dashing into an enemy (the rush) is now a quick stun with no damage",
+   "Bulwark Shield, Kite Shield and Rocket Fist descriptions no longer mention ram-dash damage"
+  ]
+ },
+ {
   "version": "0.3.122",
   "date": "Dec 8, 2026",
   "title": "Bitbolt's real fist and pile-on protection",
