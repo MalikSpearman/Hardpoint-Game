@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.3.118",
+  "date": "Dec 8, 2026",
+  "title": "Online tune-up: smoother Versus, plus host-run and direct links to try",
+  "items": [
+   "Online Versus: input delay is now picked from your ping, sync is checked three times as often so corrections are smaller, and rewinds ease in on screen instead of popping",
+   "Online HUD: shows delay and rewind (Versus) or input lag (host-run), and DIRECT when a direct link is in use",
+   "Experimental, off by default: host-run for co-op Rogue and Royale (host setting ko-hostrun = 1) with guest-side prediction for running, dashes and jumps",
+   "Experimental, off by default: direct player-to-player links with the relay as fallback (host setting ko-p2p = 1)",
+   "Every publish now runs a two-player online sync test"
+  ]
+ },
+ {
   "version": "0.3.117",
   "date": "Dec 8, 2026",
   "title": "Xbox controllers, online fixes and fair cover",
