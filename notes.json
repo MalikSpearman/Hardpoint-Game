@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.3.107",
+  "date": "Dec 7, 2026",
+  "title": "VALOR joins, Wishbell and Bitbolt rebuilt",
+  "items": [
+   "VALOR replaces the Grandslam blockout: a white-and-gold knight with a two-handed greatsword, a bolt crossbow on his right gauntlet (piercing bolts; hold for TRINITY BOLT, three at once) and cape thrusters",
+   "HEAVEN'S VERDICT: VALOR's cape spreads into wings and lifts him in a gold aura while the pillar charges, then the slam; it can no longer time out before the auto-slam",
+   "Wishbell rebuilt: new body with real hands, her bell wand, petal shield and full twin tails",
+   "Bitbolt rebuilt to the toy-bot proportions, jets fire from his pack's nozzles",
+   "Every ultimate's power-up is now a 3D flame aura instead of the flat yellow flames"
+  ]
+ },
+ {
   "version": "0.3.106",
   "date": "Dec 7, 2026",
   "title": "AOI is back, with the new combat sounds",

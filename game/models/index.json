@@ -107,7 +107,13 @@
   "y_pack": "parts/y_pack.glb",
   "y_yoyoP": "parts/y_yoyoP.glb",
   "y_yoyoG": "parts/y_yoyoG.glb",
-  "t_kunai": "parts/t_kunai.glb"
+  "t_kunai": "parts/t_kunai.glb",
+  "bb_pack": "parts/bb_pack.glb",
+  "wb_pack": "parts/wb_pack.glb",
+  "wb_shield": "parts/wb_shield.glb",
+  "v_sword": "parts/v_sword.glb",
+  "v_xbow": "parts/v_xbow.glb",
+  "v_cape": "parts/v_cape.glb"
  },
  "aurelia": "aurelia.glb",
  "momo": "momo.glb",
@@ -161,5 +167,6 @@
  },
  "wstrings_toy": "wstrings_toy.glb",
  "yumi": "yumi.glb",
- "aoi": "aoi.glb"
+ "aoi": "aoi.glb",
+ "valor": "valor.glb"
 }
