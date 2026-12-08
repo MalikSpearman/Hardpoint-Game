@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.114",
+  "date": "Dec 7, 2026",
+  "title": "RAINCHECK's full kit",
+  "items": [
+   "RAINCHECK's full kit: umbrella combos with boot-kick finishers (Umbrella Lunge, Puddle Slide, Umbrella Pop), a Puddle Stomp air string and a Soaking spin-top twirl",
+   "New status SOAKED: her water puts it on (gun drops, the Super Soaker charge shot, charged umbrella hits, the Water Balloon, the Thundercloud's rain); dash 3 times to shake it off",
+   "Umbrella Shield: pops the umbrella open and splashes shots back as raindrops",
+   "Water Balloon bomb, Thundercloud pod and the THUNDERCLAP ultimate: three bolts per foe; Soaked foes can't dodge them and take more"
+  ]
+ },
+ {
   "version": "0.3.113",
   "date": "Dec 7, 2026",
   "title": "Classic Skipjet returns and clean rounds",
