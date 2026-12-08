@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.112",
+  "date": "Dec 7, 2026",
+  "title": "Softer sword sounds and new portraits",
+  "items": [
+   "Sword swings are now soft, subtle whooshes, and blade hits land with a quiet slice instead of a metal shing.",
+   "Charged attacks release with a low power burst instead of a slash sound.",
+   "VALOR, RAINCHECK and AOI now have profile portraits."
+  ]
+ },
+ {
   "version": "0.3.111",
   "date": "Dec 7, 2026",
   "title": "RAINCHECK joins as a test fighter",
