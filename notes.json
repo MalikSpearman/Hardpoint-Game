@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.120",
+  "date": "Dec 8, 2026",
+  "title": "Volcano Diorama, giant pinball, map sounds",
+  "items": [
+   "New map: Volcano Diorama, a science fair project whose volcano erupts baking-soda foam every 20 seconds",
+   "Medal Pinball rebuilt as a giant real pinball machine with ramps, targets, a trophy and more cover",
+   "Every map hazard has sound now; pinball bumpers flash when they hit, and the rooftop got a makeover",
+   "Raincheck: water and thunder sounds, stronger water gun and Thunderclap"
+  ]
+ },
+ {
   "version": "0.3.119",
   "date": "Dec 8, 2026",
   "title": "Nine new maps",
