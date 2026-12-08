@@ -1,5 +1,20 @@
 [
  {
+  "version": "0.3.117",
+  "date": "Dec 8, 2026",
+  "title": "Xbox controllers, online fixes and fair cover",
+  "items": [
+   "Xbox controller support: every action is on the same button as the PlayStation pad, and prompts show Xbox button names while an Xbox pad is in use",
+   "Online Rogue co-op: a friend who joined from the main menu now sees the match on their own screen, and both players always get the same gate choices",
+   "Online: other players' shots, missiles and bombs keep their proper look and trails",
+   "Online Royale: invited pilots join your squad, and the host can move pilots between squads in the room",
+   "Random maps always have enough tall cover, with some in every quarter of the ring",
+   "Enemies counter far less often",
+   "RAINCHECK's open umbrella no longer gets stuck out",
+   "Exit Game on the main menu (desktop app)"
+  ]
+ },
+ {
   "version": "0.3.116",
   "date": "Dec 8, 2026",
   "title": "Online fix: matches stay in sync",
