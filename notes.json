@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.125",
+  "date": "Dec 8, 2026",
+  "title": "Online fix: ultimates stay in sync",
+  "items": [
+   "Tidal Hurricane no longer pulls the two players' games apart: the fighter it carries is now in the same place on both machines",
+   "That drift is also what made the game rewind and repeat sounds",
+   "Your opponent's power-up aura now always shows on your screen too"
+  ]
+ },
+ {
   "version": "0.3.124",
   "date": "Dec 8, 2026",
   "title": "Element auras and dressed-up maps",
