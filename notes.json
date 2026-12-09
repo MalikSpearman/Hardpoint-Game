@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.126",
+  "date": "Dec 8, 2026",
+  "title": "Online fix: three more causes of drift",
+  "items": [
+   "Ultimates that carry a 3D object (AX-07's charging ball, the Sky Bomber's bombs and lock ring, the giant yo-yo) now rewind properly online, so both players see the same result",
+   "Picking up a broken-off part online now happens on both players' games, not just one",
+   "Fewer rewinds should also mean fewer repeated sounds and hitches"
+  ]
+ },
+ {
   "version": "0.3.125",
   "date": "Dec 8, 2026",
   "title": "Online fix: ultimates stay in sync",
