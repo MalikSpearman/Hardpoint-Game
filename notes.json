@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.127",
+  "date": "Dec 14, 2026",
+  "title": "Online guard rails",
+  "items": [
+   "Online matches now check more of each fighter between the two players, so a drift gets caught and repaired sooner.",
+   "The same sound from the same spot can no longer play twice at once.",
+   "Every update is now tested with three online matches with ultimates firing before it goes out."
+  ]
+ },
+ {
   "version": "0.3.126",
   "date": "Dec 8, 2026",
   "title": "Online fix: three more causes of drift",
