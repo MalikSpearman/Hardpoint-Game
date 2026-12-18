@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.3.128",
+  "date": "Dec 18, 2026",
+  "title": "Levels mode: the Breakfast Table",
+  "items": [
+   "Rogue Run has a new LEVELS style: pick LEVELS · RUN-THROUGH in the Rogue panel to play the Breakfast Table as one big run-through level instead of room to room.",
+   "Forks at every landing: the jar high lane, across the table (cereal bowl Lockdown) or the sink; then fridge shelves or the stovetop with an Elite Nest.",
+   "New boss BREWZILLA on the burner arena: hot-coffee splash, tail lightning, a full-arena Overload slam (get up on the cereal boxes) and a stomp.",
+   "The whole level is a detailed kitchen built in Blender with baked lighting: coffee maker, kettle, fridge, pendant lamps, wall cabinets, steam, embers and frost mist."
+  ]
+ },
+ {
   "version": "0.3.127",
   "date": "Dec 14, 2026",
   "title": "Online guard rails",

@@ -152,7 +152,8 @@
   "toaster": "toys/toaster.glb",
   "windup": "toys/windup.glb",
   "yoyo": "toys/yoyo.glb",
-  "zoomer": "toys/zoomer.glb"
+  "zoomer": "toys/zoomer.glb",
+  "brewzilla": "toys/brewzilla.glb"
  },
  "skipjet": "skipjet.glb",
  "snap": "snap.glb",
