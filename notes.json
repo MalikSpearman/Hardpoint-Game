@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.3.129",
+  "date": "Dec 20, 2026",
+  "title": "Starspin's dash back to normal",
+  "items": [
+   "STARSPIN's dash uses the same boost and dash effects as everyone else (his special jet dash is off)"
+  ]
+ },
+ {
   "version": "0.3.128",
   "date": "Dec 18, 2026",
   "title": "Levels mode: the Breakfast Table",
